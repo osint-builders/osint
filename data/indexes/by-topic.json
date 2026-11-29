@@ -1,222 +1,210 @@
 [
   {
     "topic": "military",
-    "count": 1140
+    "count": 1088
   },
   {
     "topic": "ukraine",
-    "count": 736
+    "count": 707
   },
   {
     "topic": "conflict",
-    "count": 708
-  },
-  {
-    "topic": "russia",
-    "count": 637
+    "count": 687
   },
   {
     "topic": "geopolitic",
-    "count": 633
+    "count": 616
+  },
+  {
+    "topic": "russia",
+    "count": 613
   },
   {
     "topic": "diplomacy",
-    "count": 582
+    "count": 560
   },
   {
     "topic": "united-state",
-    "count": 493
+    "count": 470
   },
   {
     "topic": "iran",
-    "count": 462
+    "count": 446
   },
   {
     "topic": "israel",
-    "count": 396
+    "count": 378
   },
   {
     "topic": "middle-east",
-    "count": 375
+    "count": 358
   },
   {
     "topic": "china",
-    "count": 279
-  },
-  {
-    "topic": "palestine",
-    "count": 259
+    "count": 264
   },
   {
     "topic": "yemen",
-    "count": 252
+    "count": 250
+  },
+  {
+    "topic": "palestine",
+    "count": 245
   },
   {
     "topic": "saudi-arabia",
-    "count": 201
-  },
-  {
-    "topic": "military-operation",
-    "count": 190
+    "count": 199
   },
   {
     "topic": "politic",
-    "count": 189
+    "count": 187
+  },
+  {
+    "topic": "military-operation",
+    "count": 184
   },
   {
     "topic": "international-relation",
-    "count": 185
+    "count": 183
   },
   {
     "topic": "sanction",
-    "count": 178
+    "count": 170
   },
   {
     "topic": "defense",
-    "count": 176
+    "count": 167
   },
   {
     "topic": "houthi",
-    "count": 169
+    "count": 167
   },
   {
     "topic": "security",
-    "count": 164
+    "count": 162
   },
   {
     "topic": "gaza",
-    "count": 160
+    "count": 151
   },
   {
     "topic": "infrastructure",
-    "count": 153
-  },
-  {
-    "topic": "drone",
-    "count": 139
+    "count": 146
   },
   {
     "topic": "nato",
-    "count": 136
+    "count": 135
+  },
+  {
+    "topic": "drone",
+    "count": 132
   },
   {
     "topic": "war",
-    "count": 127
-  },
-  {
-    "topic": "military-conflict",
-    "count": 123
+    "count": 124
   },
   {
     "topic": "technology",
-    "count": 123
+    "count": 119
+  },
+  {
+    "topic": "military-conflict",
+    "count": 116
   },
   {
     "topic": "usa",
-    "count": 115
-  },
-  {
-    "topic": "maritime",
-    "count": 109
-  },
-  {
-    "topic": "west-bank",
     "count": 108
   },
   {
-    "topic": "air-defense",
-    "count": 105
-  },
-  {
-    "topic": "casualty",
-    "count": 104
+    "topic": "maritime",
+    "count": 103
   },
   {
     "topic": "election",
     "count": 103
   },
   {
+    "topic": "air-defense",
+    "count": 102
+  },
+  {
+    "topic": "casualty",
+    "count": 98
+  },
+  {
+    "topic": "west-bank",
+    "count": 98
+  },
+  {
     "topic": "energy",
-    "count": 97
+    "count": 95
   },
   {
     "topic": "strait-of-hormuz",
-    "count": 96
-  },
-  {
-    "topic": "maritime-security",
-    "count": 88
+    "count": 91
   },
   {
     "topic": "germany",
     "count": 86
   },
   {
+    "topic": "maritime-security",
+    "count": 85
+  },
+  {
     "topic": "military-strike",
-    "count": 84
+    "count": 83
   },
   {
     "topic": "new",
     "count": 82
   },
   {
-    "topic": "syria",
-    "count": 80
+    "topic": "missile",
+    "count": 76
   },
   {
     "topic": "government",
-    "count": 80
-  },
-  {
-    "topic": "missile",
-    "count": 77
-  },
-  {
-    "topic": "intelligence",
     "count": 74
+  },
+  {
+    "topic": "syria",
+    "count": 73
   },
   {
     "topic": "trade",
-    "count": 74
+    "count": 73
   },
   {
     "topic": "attack",
-    "count": 72
+    "count": 71
   },
   {
     "topic": "shipping",
-    "count": 70
-  },
-  {
-    "topic": "airstrike",
     "count": 69
   },
   {
-    "topic": "drone-strike",
-    "count": 69
-  },
-  {
-    "topic": "taiwan",
+    "topic": "intelligence",
     "count": 68
   },
   {
-    "topic": "humanitarian",
-    "count": 67
+    "topic": "airstrike",
+    "count": 66
   },
   {
-    "topic": "aviation",
-    "count": 65
+    "topic": "drone-strike",
+    "count": 66
+  },
+  {
+    "topic": "taiwan",
+    "count": 66
+  },
+  {
+    "topic": "humanitarian",
+    "count": 64
   },
   {
     "topic": "artificial-intelligence",
-    "count": 65
-  },
-  {
-    "topic": "crime",
-    "count": 65
-  },
-  {
-    "topic": "protest",
     "count": 64
   },
   {
@@ -224,64 +212,68 @@
     "count": 64
   },
   {
-    "topic": "naval-operation",
+    "topic": "aviation",
     "count": 63
   },
   {
-    "topic": "humanitarian-crisi",
+    "topic": "naval-operation",
     "count": 62
+  },
+  {
+    "topic": "crime",
+    "count": 62
+  },
+  {
+    "topic": "protest",
+    "count": 61
   },
   {
     "topic": "lebanon",
-    "count": 62
+    "count": 56
   },
   {
-    "topic": "disaster",
-    "count": 62
+    "topic": "humanitarian-crisi",
+    "count": 56
   },
   {
     "topic": "us-navy",
-    "count": 59
+    "count": 55
   },
   {
-    "topic": "naval",
-    "count": 58
+    "topic": "disaster",
+    "count": 55
   },
   {
     "topic": "united-kingdom",
-    "count": 58
+    "count": 55
   },
   {
-    "topic": "north-korea",
+    "topic": "naval",
     "count": 54
   },
   {
     "topic": "human-right",
-    "count": 54
+    "count": 52
   },
   {
     "topic": "france",
     "count": 52
   },
   {
-    "topic": "civilian-casualty",
+    "topic": "north-korea",
     "count": 51
-  },
-  {
-    "topic": "economic",
-    "count": 50
   },
   {
     "topic": "japan",
     "count": 50
   },
   {
-    "topic": "occupation",
-    "count": 48
+    "topic": "economic",
+    "count": 49
   },
   {
-    "topic": "strike",
-    "count": 48
+    "topic": "civilian-casualty",
+    "count": 49
   },
   {
     "topic": "south-korea",
@@ -292,11 +284,11 @@
     "count": 47
   },
   {
-    "topic": "drone-attack",
-    "count": 46
+    "topic": "strike",
+    "count": 47
   },
   {
-    "topic": "europe",
+    "topic": "occupation",
     "count": 45
   },
   {
@@ -304,19 +296,19 @@
     "count": 45
   },
   {
+    "topic": "drone-attack",
+    "count": 45
+  },
+  {
     "topic": "breaking-new",
     "count": 45
   },
   {
-    "topic": "negotiation",
+    "topic": "europe",
     "count": 44
   },
   {
     "topic": "uk",
-    "count": 44
-  },
-  {
-    "topic": "military-technology",
     "count": 43
   },
   {
@@ -324,15 +316,11 @@
     "count": 43
   },
   {
-    "topic": "economy",
+    "topic": "negotiation",
     "count": 42
   },
   {
     "topic": "red-sea",
-    "count": 42
-  },
-  {
-    "topic": "natural-disaster",
     "count": 41
   },
   {
@@ -344,16 +332,16 @@
     "count": 41
   },
   {
-    "topic": "policy",
-    "count": 39
+    "topic": "economy",
+    "count": 40
+  },
+  {
+    "topic": "military-technology",
+    "count": 40
   },
   {
     "topic": "indo-pacific",
     "count": 39
-  },
-  {
-    "topic": "energy-security",
-    "count": 38
   },
   {
     "topic": "poland",
@@ -368,47 +356,35 @@
     "count": 38
   },
   {
-    "topic": "weapon",
+    "topic": "energy-security",
     "count": 37
-  },
-  {
-    "topic": "law-enforcement",
-    "count": 37
-  },
-  {
-    "topic": "terrorism",
-    "count": 37
-  },
-  {
-    "topic": "regional-security",
-    "count": 36
-  },
-  {
-    "topic": "education",
-    "count": 36
   },
   {
     "topic": "territorial-control",
     "count": 36
   },
   {
-    "topic": "combat",
+    "topic": "natural-disaster",
+    "count": 36
+  },
+  {
+    "topic": "terrorism",
+    "count": 36
+  },
+  {
+    "topic": "weapon",
     "count": 35
   },
   {
-    "topic": "governance",
+    "topic": "law-enforcement",
     "count": 35
   },
   {
-    "topic": "settlement",
-    "count": 33
+    "topic": "regional-security",
+    "count": 34
   },
   {
-    "topic": "explosion",
-    "count": 33
-  },
-  {
-    "topic": "destroyer",
+    "topic": "education",
     "count": 33
   },
   {
@@ -417,6 +393,10 @@
   },
   {
     "topic": "israel-palestine",
+    "count": 33
+  },
+  {
+    "topic": "policy",
     "count": 33
   },
   {
@@ -432,32 +412,20 @@
     "count": 32
   },
   {
+    "topic": "settlement",
+    "count": 32
+  },
+  {
+    "topic": "explosion",
+    "count": 32
+  },
+  {
     "topic": "us-china-relation",
     "count": 32
   },
   {
     "topic": "australia",
     "count": 32
-  },
-  {
-    "topic": "ceasefire",
-    "count": 31
-  },
-  {
-    "topic": "war-crime",
-    "count": 31
-  },
-  {
-    "topic": "warship",
-    "count": 31
-  },
-  {
-    "topic": "weather",
-    "count": 31
-  },
-  {
-    "topic": "transportation",
-    "count": 31
   },
   {
     "topic": "xi-jinping",
@@ -468,19 +436,31 @@
     "count": 31
   },
   {
+    "topic": "governance",
+    "count": 31
+  },
+  {
     "topic": "canada",
     "count": 31
   },
   {
-    "topic": "detention",
+    "topic": "combat",
+    "count": 31
+  },
+  {
+    "topic": "destroyer",
+    "count": 31
+  },
+  {
+    "topic": "transportation",
     "count": 30
   },
   {
-    "topic": "nepal",
+    "topic": "weather",
     "count": 30
   },
   {
-    "topic": "turkey",
+    "topic": "ceasefire",
     "count": 30
   },
   {
@@ -488,11 +468,7 @@
     "count": 30
   },
   {
-    "topic": "aircraft",
-    "count": 29
-  },
-  {
-    "topic": "deployment",
+    "topic": "detention",
     "count": 29
   },
   {
@@ -504,31 +480,23 @@
     "count": 29
   },
   {
-    "topic": "immigration",
-    "count": 28
-  },
-  {
-    "topic": "nuclear",
-    "count": 28
-  },
-  {
     "topic": "russia-ukraine-war",
     "count": 28
   },
   {
-    "topic": "death",
-    "count": 27
+    "topic": "deployment",
+    "count": 28
   },
   {
-    "topic": "operation",
-    "count": 27
+    "topic": "turkey",
+    "count": 28
   },
   {
-    "topic": "supply-chain",
-    "count": 27
+    "topic": "warship",
+    "count": 28
   },
   {
-    "topic": "pakistan",
+    "topic": "war-crime",
     "count": 27
   },
   {
@@ -536,19 +504,11 @@
     "count": 27
   },
   {
-    "topic": "press-freedom",
-    "count": 26
+    "topic": "nuclear",
+    "count": 27
   },
   {
-    "topic": "economic-policy",
-    "count": 26
-  },
-  {
-    "topic": "agriculture",
-    "count": 26
-  },
-  {
-    "topic": "media",
+    "topic": "aircraft",
     "count": 26
   },
   {
@@ -560,35 +520,47 @@
     "count": 26
   },
   {
-    "topic": "putin",
-    "count": 25
-  },
-  {
-    "topic": "electronic-warfare",
-    "count": 25
-  },
-  {
-    "topic": "warfare",
-    "count": 25
-  },
-  {
-    "topic": "africa",
-    "count": 25
-  },
-  {
     "topic": "drone-warfare",
     "count": 25
   },
   {
-    "topic": "settler",
+    "topic": "supply-chain",
+    "count": 25
+  },
+  {
+    "topic": "death",
+    "count": 25
+  },
+  {
+    "topic": "media",
+    "count": 25
+  },
+  {
+    "topic": "agriculture",
+    "count": 25
+  },
+  {
+    "topic": "pakistan",
+    "count": 25
+  },
+  {
+    "topic": "operation",
+    "count": 25
+  },
+  {
+    "topic": "putin",
     "count": 24
   },
   {
-    "topic": "south-china-sea",
+    "topic": "nepal",
     "count": 24
   },
   {
     "topic": "ballistic-missile",
+    "count": 24
+  },
+  {
+    "topic": "economic-policy",
     "count": 24
   },
   {
@@ -600,20 +572,12 @@
     "count": 24
   },
   {
-    "topic": "frontline",
-    "count": 23
+    "topic": "africa",
+    "count": 24
   },
   {
-    "topic": "ukraine-russia-war",
-    "count": 23
-  },
-  {
-    "topic": "ai",
-    "count": 23
-  },
-  {
-    "topic": "coast-guard",
-    "count": 23
+    "topic": "press-freedom",
+    "count": 24
   },
   {
     "topic": "manufacturing",
@@ -624,20 +588,24 @@
     "count": 23
   },
   {
+    "topic": "warfare",
+    "count": 23
+  },
+  {
     "topic": "military-exercise",
+    "count": 23
+  },
+  {
+    "topic": "south-china-sea",
+    "count": 23
+  },
+  {
+    "topic": "electronic-warfare",
     "count": 23
   },
   {
     "topic": "india",
     "count": 23
-  },
-  {
-    "topic": "cybersecurity",
-    "count": 22
-  },
-  {
-    "topic": "escalation",
-    "count": 22
   },
   {
     "topic": "finance",
@@ -648,7 +616,15 @@
     "count": 22
   },
   {
+    "topic": "ai",
+    "count": 22
+  },
+  {
     "topic": "european-union",
+    "count": 22
+  },
+  {
+    "topic": "immigration",
     "count": 22
   },
   {
@@ -656,15 +632,11 @@
     "count": 22
   },
   {
-    "topic": "wagner",
-    "count": 21
+    "topic": "coast-guard",
+    "count": 22
   },
   {
-    "topic": "trump-administration",
-    "count": 21
-  },
-  {
-    "topic": "state-visit",
+    "topic": "frontline",
     "count": 21
   },
   {
@@ -680,27 +652,23 @@
     "count": 21
   },
   {
+    "topic": "escalation",
+    "count": 21
+  },
+  {
     "topic": "military-aid",
     "count": 21
   },
   {
-    "topic": "tanker",
-    "count": 20
-  },
-  {
-    "topic": "international-law",
-    "count": 20
-  },
-  {
-    "topic": "mediterranean",
-    "count": 20
-  },
-  {
-    "topic": "sport",
-    "count": 20
-  },
-  {
     "topic": "us-foreign-policy",
+    "count": 20
+  },
+  {
+    "topic": "state-visit",
+    "count": 20
+  },
+  {
+    "topic": "cybersecurity",
     "count": 20
   },
   {
@@ -712,6 +680,10 @@
     "count": 20
   },
   {
+    "topic": "trump-administration",
+    "count": 20
+  },
+  {
     "topic": "telegram",
     "count": 20
   },
@@ -720,27 +692,15 @@
     "count": 20
   },
   {
-    "topic": "jordan",
-    "count": 19
-  },
-  {
-    "topic": "nuclear-weapon",
-    "count": 19
-  },
-  {
-    "topic": "activism",
-    "count": 19
-  },
-  {
-    "topic": "ethiopia",
-    "count": 19
-  },
-  {
     "topic": "florida",
     "count": 19
   },
   {
     "topic": "defense-technology",
+    "count": 19
+  },
+  {
+    "topic": "sport",
     "count": 19
   },
   {
@@ -768,22 +728,6 @@
     "count": 19
   },
   {
-    "topic": "submarine",
-    "count": 18
-  },
-  {
-    "topic": "flood",
-    "count": 18
-  },
-  {
-    "topic": "qatar",
-    "count": 18
-  },
-  {
-    "topic": "strategy",
-    "count": 18
-  },
-  {
     "topic": "sabotage",
     "count": 18
   },
@@ -792,7 +736,31 @@
     "count": 18
   },
   {
+    "topic": "jordan",
+    "count": 18
+  },
+  {
+    "topic": "mediterranean",
+    "count": 18
+  },
+  {
+    "topic": "tanker",
+    "count": 18
+  },
+  {
+    "topic": "international-law",
+    "count": 18
+  },
+  {
+    "topic": "ukraine-russia-war",
+    "count": 18
+  },
+  {
     "topic": "eu",
+    "count": 18
+  },
+  {
+    "topic": "settler",
     "count": 18
   },
   {
@@ -800,23 +768,19 @@
     "count": 18
   },
   {
-    "topic": "donetsk",
+    "topic": "submarine",
     "count": 17
   },
   {
-    "topic": "zaporizhzhia",
-    "count": 17
-  },
-  {
-    "topic": "arrest",
-    "count": 17
-  },
-  {
-    "topic": "flooding",
+    "topic": "nuclear-weapon",
     "count": 17
   },
   {
     "topic": "public-health",
+    "count": 17
+  },
+  {
+    "topic": "qatar",
     "count": 17
   },
   {
@@ -828,24 +792,8 @@
     "count": 17
   },
   {
-    "topic": "us-diplomacy",
-    "count": 16
-  },
-  {
-    "topic": "justice",
-    "count": 16
-  },
-  {
-    "topic": "migration",
-    "count": 16
-  },
-  {
-    "topic": "rescue",
-    "count": 16
-  },
-  {
-    "topic": "regional-conflict",
-    "count": 16
+    "topic": "wagner",
+    "count": 17
   },
   {
     "topic": "black-sea",
@@ -857,6 +805,14 @@
   },
   {
     "topic": "military-escalation",
+    "count": 16
+  },
+  {
+    "topic": "arrest",
+    "count": 16
+  },
+  {
+    "topic": "zaporizhzhia",
     "count": 16
   },
   {
@@ -884,39 +840,47 @@
     "count": 16
   },
   {
+    "topic": "strategy",
+    "count": 16
+  },
+  {
     "topic": "brazil",
     "count": 16
   },
   {
-    "topic": "accountability",
-    "count": 15
-  },
-  {
-    "topic": "regulation",
-    "count": 15
-  },
-  {
-    "topic": "military-equipment",
-    "count": 15
-  },
-  {
-    "topic": "shooting",
-    "count": 15
-  },
-  {
-    "topic": "nasa",
-    "count": 15
-  },
-  {
-    "topic": "emergency",
-    "count": 15
+    "topic": "ethiopia",
+    "count": 16
   },
   {
     "topic": "hybrid-warfare",
     "count": 15
   },
   {
+    "topic": "rescue",
+    "count": 15
+  },
+  {
+    "topic": "regional-conflict",
+    "count": 15
+  },
+  {
+    "topic": "donetsk",
+    "count": 15
+  },
+  {
+    "topic": "flooding",
+    "count": 15
+  },
+  {
+    "topic": "migration",
+    "count": 15
+  },
+  {
     "topic": "military-strategy",
+    "count": 15
+  },
+  {
+    "topic": "activism",
     "count": 15
   },
   {
@@ -944,43 +908,15 @@
     "count": 15
   },
   {
-    "topic": "satellite-imagery",
-    "count": 14
-  },
-  {
-    "topic": "civilian",
-    "count": 14
-  },
-  {
-    "topic": "moscow",
-    "count": 14
-  },
-  {
-    "topic": "border",
-    "count": 14
-  },
-  {
-    "topic": "spain",
-    "count": 14
-  },
-  {
-    "topic": "indonesia",
-    "count": 14
-  },
-  {
-    "topic": "missing-person",
-    "count": 14
-  },
-  {
-    "topic": "hezbollah",
-    "count": 14
-  },
-  {
     "topic": "irgc",
     "count": 14
   },
   {
     "topic": "mali",
+    "count": 14
+  },
+  {
+    "topic": "nasa",
     "count": 14
   },
   {
@@ -992,11 +928,27 @@
     "count": 14
   },
   {
+    "topic": "justice",
+    "count": 14
+  },
+  {
+    "topic": "military-equipment",
+    "count": 14
+  },
+  {
     "topic": "armed-force",
     "count": 14
   },
   {
+    "topic": "us-diplomacy",
+    "count": 14
+  },
+  {
     "topic": "new-york",
+    "count": 14
+  },
+  {
+    "topic": "regulation",
     "count": 14
   },
   {
@@ -1008,7 +960,15 @@
     "count": 14
   },
   {
+    "topic": "emergency",
+    "count": 14
+  },
+  {
     "topic": "training",
+    "count": 14
+  },
+  {
+    "topic": "shooting",
     "count": 14
   },
   {
@@ -1016,39 +976,19 @@
     "count": 14
   },
   {
-    "topic": "entertainment",
-    "count": 13
-  },
-  {
-    "topic": "vessel-tracking",
-    "count": 13
-  },
-  {
-    "topic": "military-attack",
-    "count": 13
-  },
-  {
-    "topic": "serbia",
-    "count": 13
-  },
-  {
-    "topic": "emergency-response",
-    "count": 13
-  },
-  {
-    "topic": "unmanned-system",
-    "count": 13
-  },
-  {
-    "topic": "health",
-    "count": 13
-  },
-  {
-    "topic": "history",
-    "count": 13
-  },
-  {
     "topic": "sahel",
+    "count": 13
+  },
+  {
+    "topic": "spain",
+    "count": 13
+  },
+  {
+    "topic": "missing-person",
+    "count": 13
+  },
+  {
+    "topic": "border",
     "count": 13
   },
   {
@@ -1060,7 +1000,15 @@
     "count": 13
   },
   {
+    "topic": "indonesia",
+    "count": 13
+  },
+  {
     "topic": "lithuania",
+    "count": 13
+  },
+  {
+    "topic": "accountability",
     "count": 13
   },
   {
@@ -1068,7 +1016,15 @@
     "count": 13
   },
   {
+    "topic": "civilian",
+    "count": 13
+  },
+  {
     "topic": "semiconductor",
+    "count": 13
+  },
+  {
+    "topic": "moscow",
     "count": 13
   },
   {
@@ -1104,15 +1060,19 @@
     "count": 13
   },
   {
-    "topic": "environment",
-    "count": 12
-  },
-  {
-    "topic": "border-security",
-    "count": 12
-  },
-  {
     "topic": "critical-infrastructure",
+    "count": 12
+  },
+  {
+    "topic": "flood",
+    "count": 12
+  },
+  {
+    "topic": "unmanned-system",
+    "count": 12
+  },
+  {
+    "topic": "health",
     "count": 12
   },
   {
@@ -1121,6 +1081,22 @@
   },
   {
     "topic": "congress",
+    "count": 12
+  },
+  {
+    "topic": "military-attack",
+    "count": 12
+  },
+  {
+    "topic": "entertainment",
+    "count": 12
+  },
+  {
+    "topic": "vessel-tracking",
+    "count": 12
+  },
+  {
+    "topic": "satellite-imagery",
     "count": 12
   },
   {
@@ -1136,7 +1112,15 @@
     "count": 12
   },
   {
+    "topic": "emergency-response",
+    "count": 12
+  },
+  {
     "topic": "weapons-system",
+    "count": 12
+  },
+  {
+    "topic": "hezbollah",
     "count": 12
   },
   {
@@ -1152,35 +1136,15 @@
     "count": 12
   },
   {
-    "topic": "threat",
-    "count": 11
-  },
-  {
-    "topic": "un",
-    "count": 11
-  },
-  {
-    "topic": "morocco",
-    "count": 11
-  },
-  {
-    "topic": "military-aircraft",
-    "count": 11
-  },
-  {
-    "topic": "greece",
-    "count": 11
-  },
-  {
-    "topic": "law",
-    "count": 11
-  },
-  {
-    "topic": "innovation",
-    "count": 11
+    "topic": "history",
+    "count": 12
   },
   {
     "topic": "artillery",
+    "count": 11
+  },
+  {
+    "topic": "environment",
     "count": 11
   },
   {
@@ -1244,6 +1208,10 @@
     "count": 11
   },
   {
+    "topic": "border-security",
+    "count": 11
+  },
+  {
     "topic": "kharkiv",
     "count": 11
   },
@@ -1256,47 +1224,15 @@
     "count": 11
   },
   {
-    "topic": "military-communication",
-    "count": 10
-  },
-  {
-    "topic": "blockade",
-    "count": 10
-  },
-  {
-    "topic": "maintenance",
-    "count": 10
-  },
-  {
-    "topic": "refugee",
-    "count": 10
-  },
-  {
-    "topic": "space",
-    "count": 10
-  },
-  {
-    "topic": "procurement",
-    "count": 10
-  },
-  {
-    "topic": "mudslide",
-    "count": 10
-  },
-  {
-    "topic": "naval-deployment",
-    "count": 10
-  },
-  {
-    "topic": "niger",
-    "count": 10
-  },
-  {
     "topic": "crisi",
     "count": 10
   },
   {
     "topic": "military-intelligence",
+    "count": 10
+  },
+  {
+    "topic": "innovation",
     "count": 10
   },
   {
@@ -1313,6 +1249,14 @@
   },
   {
     "topic": "korea",
+    "count": 10
+  },
+  {
+    "topic": "threat",
+    "count": 10
+  },
+  {
+    "topic": "law",
     "count": 10
   },
   {
@@ -1336,7 +1280,15 @@
     "count": 10
   },
   {
+    "topic": "military-aircraft",
+    "count": 10
+  },
+  {
     "topic": "export",
+    "count": 10
+  },
+  {
+    "topic": "un",
     "count": 10
   },
   {
@@ -1348,51 +1300,15 @@
     "count": 10
   },
   {
-    "topic": "oman",
-    "count": 9
-  },
-  {
-    "topic": "refinery",
-    "count": 9
-  },
-  {
-    "topic": "norfolk",
-    "count": 9
-  },
-  {
-    "topic": "afghanistan",
-    "count": 9
-  },
-  {
-    "topic": "memorial",
-    "count": 9
-  },
-  {
-    "topic": "demolition",
-    "count": 9
-  },
-  {
-    "topic": "genocide",
-    "count": 9
-  },
-  {
-    "topic": "sudan",
-    "count": 9
-  },
-  {
-    "topic": "aircraft-carrier",
-    "count": 9
-  },
-  {
-    "topic": "children",
-    "count": 9
-  },
-  {
-    "topic": "us-iran-conflict",
-    "count": 9
+    "topic": "morocco",
+    "count": 10
   },
   {
     "topic": "military-infrastructure",
+    "count": 9
+  },
+  {
+    "topic": "mudslide",
     "count": 9
   },
   {
@@ -1416,7 +1332,15 @@
     "count": 9
   },
   {
+    "topic": "space",
+    "count": 9
+  },
+  {
     "topic": "infrastructure-attack",
+    "count": 9
+  },
+  {
+    "topic": "military-communication",
     "count": 9
   },
   {
@@ -1429,6 +1353,10 @@
   },
   {
     "topic": "reconstruction",
+    "count": 9
+  },
+  {
+    "topic": "serbia",
     "count": 9
   },
   {
@@ -1460,7 +1388,19 @@
     "count": 9
   },
   {
+    "topic": "procurement",
+    "count": 9
+  },
+  {
+    "topic": "greece",
+    "count": 9
+  },
+  {
     "topic": "combat-operation",
+    "count": 9
+  },
+  {
+    "topic": "naval-deployment",
     "count": 9
   },
   {
@@ -1504,6 +1444,10 @@
     "count": 9
   },
   {
+    "topic": "refugee",
+    "count": 9
+  },
+  {
     "topic": "jerusalem",
     "count": 9
   },
@@ -1514,50 +1458,6 @@
   {
     "topic": "communication",
     "count": 9
-  },
-  {
-    "topic": "gulf",
-    "count": 8
-  },
-  {
-    "topic": "drone-operation",
-    "count": 8
-  },
-  {
-    "topic": "carrier",
-    "count": 8
-  },
-  {
-    "topic": "energy-crisi",
-    "count": 8
-  },
-  {
-    "topic": "border-conflict",
-    "count": 8
-  },
-  {
-    "topic": "sovereignty",
-    "count": 8
-  },
-  {
-    "topic": "fpv-drone",
-    "count": 8
-  },
-  {
-    "topic": "national-security",
-    "count": 8
-  },
-  {
-    "topic": "political-crisi",
-    "count": 8
-  },
-  {
-    "topic": "economic-impact",
-    "count": 8
-  },
-  {
-    "topic": "maritime-disaster",
-    "count": 8
   },
   {
     "topic": "us-relation",
@@ -1576,11 +1476,19 @@
     "count": 8
   },
   {
+    "topic": "demolition",
+    "count": 8
+  },
+  {
     "topic": "defense-policy",
     "count": 8
   },
   {
     "topic": "espionage",
+    "count": 8
+  },
+  {
+    "topic": "children",
     "count": 8
   },
   {
@@ -1616,6 +1524,10 @@
     "count": 8
   },
   {
+    "topic": "us-iran-conflict",
+    "count": 8
+  },
+  {
     "topic": "hebron",
     "count": 8
   },
@@ -1632,11 +1544,23 @@
     "count": 8
   },
   {
+    "topic": "memorial",
+    "count": 8
+  },
+  {
     "topic": "counter-terrorism",
     "count": 8
   },
   {
     "topic": "missile-attack",
+    "count": 8
+  },
+  {
+    "topic": "aircraft-carrier",
+    "count": 8
+  },
+  {
+    "topic": "blockade",
     "count": 8
   },
   {
@@ -1692,7 +1616,15 @@
     "count": 8
   },
   {
+    "topic": "maintenance",
+    "count": 8
+  },
+  {
     "topic": "pacific",
+    "count": 8
+  },
+  {
+    "topic": "oman",
     "count": 8
   },
   {
@@ -1712,76 +1644,24 @@
     "count": 8
   },
   {
+    "topic": "refinery",
+    "count": 8
+  },
+  {
+    "topic": "norfolk",
+    "count": 8
+  },
+  {
     "topic": "aleppo",
+    "count": 8
+  },
+  {
+    "topic": "afghanistan",
     "count": 8
   },
   {
     "topic": "estonia",
     "count": 8
-  },
-  {
-    "topic": "journalism",
-    "count": 7
-  },
-  {
-    "topic": "hama",
-    "count": 7
-  },
-  {
-    "topic": "embassy",
-    "count": 7
-  },
-  {
-    "topic": "nablus",
-    "count": 7
-  },
-  {
-    "topic": "tension",
-    "count": 7
-  },
-  {
-    "topic": "korean-peninsula",
-    "count": 7
-  },
-  {
-    "topic": "mobilization",
-    "count": 7
-  },
-  {
-    "topic": "culture",
-    "count": 7
-  },
-  {
-    "topic": "defense-industry",
-    "count": 7
-  },
-  {
-    "topic": "air-base",
-    "count": 7
-  },
-  {
-    "topic": "museum",
-    "count": 7
-  },
-  {
-    "topic": "airbase",
-    "count": 7
-  },
-  {
-    "topic": "enforcement",
-    "count": 7
-  },
-  {
-    "topic": "us-korea-alliance",
-    "count": 7
-  },
-  {
-    "topic": "maritime-operation",
-    "count": 7
-  },
-  {
-    "topic": "strategic-partnership",
-    "count": 7
   },
   {
     "topic": "algeria",
@@ -1793,6 +1673,10 @@
   },
   {
     "topic": "hawaii",
+    "count": 7
+  },
+  {
+    "topic": "sovereignty",
     "count": 7
   },
   {
@@ -1809,6 +1693,10 @@
   },
   {
     "topic": "fuel",
+    "count": 7
+  },
+  {
+    "topic": "niger",
     "count": 7
   },
   {
@@ -1852,6 +1740,10 @@
     "count": 7
   },
   {
+    "topic": "gulf",
+    "count": 7
+  },
+  {
     "topic": "naval-conflict",
     "count": 7
   },
@@ -1869,6 +1761,10 @@
   },
   {
     "topic": "peace-talk",
+    "count": 7
+  },
+  {
+    "topic": "energy-crisi",
     "count": 7
   },
   {
@@ -1904,6 +1800,10 @@
     "count": 7
   },
   {
+    "topic": "national-security",
+    "count": 7
+  },
+  {
     "topic": "oil-price",
     "count": 7
   },
@@ -1916,11 +1816,23 @@
     "count": 7
   },
   {
+    "topic": "maritime-disaster",
+    "count": 7
+  },
+  {
+    "topic": "border-conflict",
+    "count": 7
+  },
+  {
     "topic": "military-base",
     "count": 7
   },
   {
     "topic": "documentary",
+    "count": 7
+  },
+  {
+    "topic": "economic-impact",
     "count": 7
   },
   {
@@ -1937,6 +1849,10 @@
   },
   {
     "topic": "parliament",
+    "count": 7
+  },
+  {
+    "topic": "drone-operation",
     "count": 7
   },
   {
@@ -1957,6 +1873,10 @@
   },
   {
     "topic": "commodity",
+    "count": 7
+  },
+  {
+    "topic": "carrier",
     "count": 7
   },
   {
@@ -1996,58 +1916,6 @@
     "count": 7
   },
   {
-    "topic": "cia",
-    "count": 6
-  },
-  {
-    "topic": "military-logistic",
-    "count": 6
-  },
-  {
-    "topic": "diplomatic",
-    "count": 6
-  },
-  {
-    "topic": "deterrence",
-    "count": 6
-  },
-  {
-    "topic": "shipping-industry",
-    "count": 6
-  },
-  {
-    "topic": "military-alliance",
-    "count": 6
-  },
-  {
-    "topic": "command-structure",
-    "count": 6
-  },
-  {
-    "topic": "theft",
-    "count": 6
-  },
-  {
-    "topic": "proliferation",
-    "count": 6
-  },
-  {
-    "topic": "electric-vehicle",
-    "count": 6
-  },
-  {
-    "topic": "belarus",
-    "count": 6
-  },
-  {
-    "topic": "strategic-analysi",
-    "count": 6
-  },
-  {
-    "topic": "combat-footage",
-    "count": 6
-  },
-  {
     "topic": "freedom-of-navigation",
     "count": 6
   },
@@ -2060,11 +1928,23 @@
     "count": 6
   },
   {
+    "topic": "strategic-partnership",
+    "count": 6
+  },
+  {
     "topic": "nuclear-policy",
     "count": 6
   },
   {
+    "topic": "journalism",
+    "count": 6
+  },
+  {
     "topic": "humanitarian-aid",
+    "count": 6
+  },
+  {
+    "topic": "us-korea-alliance",
     "count": 6
   },
   {
@@ -2081,6 +1961,10 @@
   },
   {
     "topic": "pharmaceutical",
+    "count": 6
+  },
+  {
+    "topic": "korean-peninsula",
     "count": 6
   },
   {
@@ -2140,6 +2024,10 @@
     "count": 6
   },
   {
+    "topic": "mobilization",
+    "count": 6
+  },
+  {
     "topic": "international-security",
     "count": 6
   },
@@ -2164,11 +2052,35 @@
     "count": 6
   },
   {
+    "topic": "tension",
+    "count": 6
+  },
+  {
+    "topic": "fpv-drone",
+    "count": 6
+  },
+  {
+    "topic": "genocide",
+    "count": 6
+  },
+  {
+    "topic": "airbase",
+    "count": 6
+  },
+  {
     "topic": "vietnam",
     "count": 6
   },
   {
+    "topic": "culture",
+    "count": 6
+  },
+  {
     "topic": "morale",
+    "count": 6
+  },
+  {
+    "topic": "museum",
     "count": 6
   },
   {
@@ -2196,11 +2108,27 @@
     "count": 6
   },
   {
+    "topic": "enforcement",
+    "count": 6
+  },
+  {
+    "topic": "sudan",
+    "count": 6
+  },
+  {
     "topic": "patriot-missile",
     "count": 6
   },
   {
+    "topic": "air-base",
+    "count": 6
+  },
+  {
     "topic": "us-policy",
+    "count": 6
+  },
+  {
+    "topic": "defense-industry",
     "count": 6
   },
   {
@@ -2232,6 +2160,14 @@
     "count": 6
   },
   {
+    "topic": "political-crisi",
+    "count": 6
+  },
+  {
+    "topic": "maritime-operation",
+    "count": 6
+  },
+  {
     "topic": "autonomous-system",
     "count": 6
   },
@@ -2252,74 +2188,6 @@
     "count": 6
   },
   {
-    "topic": "music",
-    "count": 5
-  },
-  {
-    "topic": "gulf-of-oman",
-    "count": 5
-  },
-  {
-    "topic": "ethnic-cleansing",
-    "count": 5
-  },
-  {
-    "topic": "naval-movement",
-    "count": 5
-  },
-  {
-    "topic": "balkan",
-    "count": 5
-  },
-  {
-    "topic": "ceuta",
-    "count": 5
-  },
-  {
-    "topic": "ramallah",
-    "count": 5
-  },
-  {
-    "topic": "palestinian-territory",
-    "count": 5
-  },
-  {
-    "topic": "luhansk",
-    "count": 5
-  },
-  {
-    "topic": "f-16",
-    "count": 5
-  },
-  {
-    "topic": "cyber-attack",
-    "count": 5
-  },
-  {
-    "topic": "tourism",
-    "count": 5
-  },
-  {
-    "topic": "panama-canal",
-    "count": 5
-  },
-  {
-    "topic": "budget",
-    "count": 5
-  },
-  {
-    "topic": "peace",
-    "count": 5
-  },
-  {
-    "topic": "robotic",
-    "count": 5
-  },
-  {
-    "topic": "us-korea-relation",
-    "count": 5
-  },
-  {
     "topic": "search-and-rescue",
     "count": 5
   },
@@ -2329,6 +2197,10 @@
   },
   {
     "topic": "iss",
+    "count": 5
+  },
+  {
+    "topic": "hama",
     "count": 5
   },
   {
@@ -2392,6 +2264,14 @@
     "count": 5
   },
   {
+    "topic": "electric-vehicle",
+    "count": 5
+  },
+  {
+    "topic": "strategic-analysi",
+    "count": 5
+  },
+  {
     "topic": "trade-policy",
     "count": 5
   },
@@ -2452,6 +2332,10 @@
     "count": 5
   },
   {
+    "topic": "shipping-industry",
+    "count": 5
+  },
+  {
     "topic": "settler-violence",
     "count": 5
   },
@@ -2465,6 +2349,10 @@
   },
   {
     "topic": "burkina-faso",
+    "count": 5
+  },
+  {
+    "topic": "diplomatic",
     "count": 5
   },
   {
@@ -2489,6 +2377,10 @@
   },
   {
     "topic": "general-staff",
+    "count": 5
+  },
+  {
+    "topic": "nablus",
     "count": 5
   },
   {
@@ -2521,6 +2413,14 @@
   },
   {
     "topic": "economic-indicator",
+    "count": 5
+  },
+  {
+    "topic": "theft",
+    "count": 5
+  },
+  {
+    "topic": "combat-footage",
     "count": 5
   },
   {
@@ -2568,6 +2468,14 @@
     "count": 5
   },
   {
+    "topic": "military-alliance",
+    "count": 5
+  },
+  {
+    "topic": "proliferation",
+    "count": 5
+  },
+  {
     "topic": "uk-military",
     "count": 5
   },
@@ -2588,11 +2496,23 @@
     "count": 5
   },
   {
+    "topic": "military-logistic",
+    "count": 5
+  },
+  {
     "topic": "baltic",
     "count": 5
   },
   {
     "topic": "fighter-aircraft",
+    "count": 5
+  },
+  {
+    "topic": "belarus",
+    "count": 5
+  },
+  {
+    "topic": "command-structure",
     "count": 5
   },
   {
@@ -2636,6 +2556,10 @@
     "count": 5
   },
   {
+    "topic": "deterrence",
+    "count": 5
+  },
+  {
     "topic": "un-general-assembly",
     "count": 5
   },
@@ -2656,75 +2580,15 @@
     "count": 5
   },
   {
-    "topic": "ukraine-military",
-    "count": 4
-  },
-  {
-    "topic": "air-strike",
-    "count": 4
-  },
-  {
-    "topic": "oil-trade",
-    "count": 4
-  },
-  {
-    "topic": "demographic",
-    "count": 4
-  },
-  {
-    "topic": "fuel-shortage",
-    "count": 4
-  },
-  {
-    "topic": "disruption",
-    "count": 4
-  },
-  {
-    "topic": "extradition",
-    "count": 4
-  },
-  {
-    "topic": "bombing",
-    "count": 4
-  },
-  {
-    "topic": "bosnia",
-    "count": 4
-  },
-  {
-    "topic": "offensive-operation",
-    "count": 4
-  },
-  {
-    "topic": "azerbaijan",
-    "count": 4
-  },
-  {
-    "topic": "maritime-shipping",
-    "count": 4
-  },
-  {
-    "topic": "humanitarian-law",
-    "count": 4
-  },
-  {
-    "topic": "austria",
-    "count": 4
-  },
-  {
-    "topic": "tibet",
-    "count": 4
-  },
-  {
-    "topic": "regional-stability",
-    "count": 4
-  },
-  {
-    "topic": "home-demolition",
+    "topic": "embassy",
     "count": 4
   },
   {
     "topic": "g20",
+    "count": 4
+  },
+  {
+    "topic": "budget",
     "count": 4
   },
   {
@@ -2733,6 +2597,10 @@
   },
   {
     "topic": "rescue-operation",
+    "count": 4
+  },
+  {
+    "topic": "ceuta",
     "count": 4
   },
   {
@@ -2816,11 +2684,23 @@
     "count": 4
   },
   {
+    "topic": "ethnic-cleansing",
+    "count": 4
+  },
+  {
+    "topic": "gulf-of-oman",
+    "count": 4
+  },
+  {
     "topic": "data-breach",
     "count": 4
   },
   {
     "topic": "army",
+    "count": 4
+  },
+  {
+    "topic": "us-korea-relation",
     "count": 4
   },
   {
@@ -2912,11 +2792,23 @@
     "count": 4
   },
   {
+    "topic": "robotic",
+    "count": 4
+  },
+  {
     "topic": "iceland",
     "count": 4
   },
   {
+    "topic": "music",
+    "count": 4
+  },
+  {
     "topic": "controversy",
+    "count": 4
+  },
+  {
+    "topic": "tourism",
     "count": 4
   },
   {
@@ -2937,6 +2829,10 @@
   },
   {
     "topic": "democracy",
+    "count": 4
+  },
+  {
+    "topic": "luhansk",
     "count": 4
   },
   {
@@ -3000,6 +2896,10 @@
     "count": 4
   },
   {
+    "topic": "panama-canal",
+    "count": 4
+  },
+  {
     "topic": "disease-outbreak",
     "count": 4
   },
@@ -3057,6 +2957,10 @@
   },
   {
     "topic": "urban-development",
+    "count": 4
+  },
+  {
+    "topic": "ramallah",
     "count": 4
   },
   {
@@ -3216,7 +3120,19 @@
     "count": 4
   },
   {
+    "topic": "f-16",
+    "count": 4
+  },
+  {
     "topic": "radar",
+    "count": 4
+  },
+  {
+    "topic": "cyber-attack",
+    "count": 4
+  },
+  {
+    "topic": "peace",
     "count": 4
   },
   {
@@ -3280,82 +3196,6 @@
     "count": 4
   },
   {
-    "topic": "russia-military",
-    "count": 3
-  },
-  {
-    "topic": "mig-29",
-    "count": 3
-  },
-  {
-    "topic": "evasion",
-    "count": 3
-  },
-  {
-    "topic": "asylum",
-    "count": 3
-  },
-  {
-    "topic": "arabian-sea",
-    "count": 3
-  },
-  {
-    "topic": "visa",
-    "count": 3
-  },
-  {
-    "topic": "kurdish",
-    "count": 3
-  },
-  {
-    "topic": "tragedy",
-    "count": 3
-  },
-  {
-    "topic": "petroleum",
-    "count": 3
-  },
-  {
-    "topic": "earthquake",
-    "count": 3
-  },
-  {
-    "topic": "russian-federation",
-    "count": 3
-  },
-  {
-    "topic": "xizang",
-    "count": 3
-  },
-  {
-    "topic": "land-dispute",
-    "count": 3
-  },
-  {
-    "topic": "belgium",
-    "count": 3
-  },
-  {
-    "topic": "regional-cooperation",
-    "count": 3
-  },
-  {
-    "topic": "economic-warfare",
-    "count": 3
-  },
-  {
-    "topic": "movement-restriction",
-    "count": 3
-  },
-  {
-    "topic": "idf",
-    "count": 3
-  },
-  {
-    "topic": "fpv",
-    "count": 3
-  },
-  {
     "topic": "dprk",
     "count": 3
   },
@@ -3372,6 +3212,10 @@
     "count": 3
   },
   {
+    "topic": "cia",
+    "count": 3
+  },
+  {
     "topic": "verification",
     "count": 3
   },
@@ -3381,6 +3225,10 @@
   },
   {
     "topic": "kim-jong-un",
+    "count": 3
+  },
+  {
+    "topic": "home-demolition",
     "count": 3
   },
   {
@@ -3424,6 +3272,10 @@
     "count": 3
   },
   {
+    "topic": "maritime-shipping",
+    "count": 3
+  },
+  {
     "topic": "nvidia",
     "count": 3
   },
@@ -3432,11 +3284,19 @@
     "count": 3
   },
   {
+    "topic": "tibet",
+    "count": 3
+  },
+  {
     "topic": "trade-restriction",
     "count": 3
   },
   {
     "topic": "cold-war",
+    "count": 3
+  },
+  {
+    "topic": "palestinian-territory",
     "count": 3
   },
   {
@@ -3584,6 +3444,10 @@
     "count": 3
   },
   {
+    "topic": "balkan",
+    "count": 3
+  },
+  {
     "topic": "aircraft-crash",
     "count": 3
   },
@@ -3597,6 +3461,10 @@
   },
   {
     "topic": "armenia",
+    "count": 3
+  },
+  {
+    "topic": "azerbaijan",
     "count": 3
   },
   {
@@ -3684,6 +3552,10 @@
     "count": 3
   },
   {
+    "topic": "air-strike",
+    "count": 3
+  },
+  {
     "topic": "voting",
     "count": 3
   },
@@ -3713,6 +3585,10 @@
   },
   {
     "topic": "israel-hezbollah",
+    "count": 3
+  },
+  {
+    "topic": "humanitarian-law",
     "count": 3
   },
   {
@@ -3784,6 +3660,10 @@
     "count": 3
   },
   {
+    "topic": "disruption",
+    "count": 3
+  },
+  {
     "topic": "violation",
     "count": 3
   },
@@ -3808,6 +3688,10 @@
     "count": 3
   },
   {
+    "topic": "austria",
+    "count": 3
+  },
+  {
     "topic": "sexual-assault",
     "count": 3
   },
@@ -3825,6 +3709,10 @@
   },
   {
     "topic": "coup",
+    "count": 3
+  },
+  {
+    "topic": "extradition",
     "count": 3
   },
   {
@@ -3865,6 +3753,10 @@
   },
   {
     "topic": "humanitarian-impact",
+    "count": 3
+  },
+  {
+    "topic": "ukraine-military",
     "count": 3
   },
   {
@@ -4116,6 +4008,10 @@
     "count": 3
   },
   {
+    "topic": "regional-stability",
+    "count": 3
+  },
+  {
     "topic": "us-ukraine-relation",
     "count": 3
   },
@@ -4165,6 +4061,10 @@
   },
   {
     "topic": "central-europe",
+    "count": 3
+  },
+  {
+    "topic": "bombing",
     "count": 3
   },
   {
@@ -4232,6 +4132,10 @@
     "count": 3
   },
   {
+    "topic": "offensive-operation",
+    "count": 3
+  },
+  {
     "topic": "territorial-claim",
     "count": 3
   },
@@ -4288,6 +4192,10 @@
     "count": 3
   },
   {
+    "topic": "naval-movement",
+    "count": 3
+  },
+  {
     "topic": "consumer-confidence",
     "count": 3
   },
@@ -4302,178 +4210,6 @@
   {
     "topic": "federal-government",
     "count": 3
-  },
-  {
-    "topic": "family",
-    "count": 2
-  },
-  {
-    "topic": "integration",
-    "count": 2
-  },
-  {
-    "topic": "lpg",
-    "count": 2
-  },
-  {
-    "topic": "virginia-class",
-    "count": 2
-  },
-  {
-    "topic": "pearl-harbor",
-    "count": 2
-  },
-  {
-    "topic": "unrwa",
-    "count": 2
-  },
-  {
-    "topic": "gulf-of-mexico",
-    "count": 2
-  },
-  {
-    "topic": "oil-spill",
-    "count": 2
-  },
-  {
-    "topic": "cargo-incident",
-    "count": 2
-  },
-  {
-    "topic": "idlib",
-    "count": 2
-  },
-  {
-    "topic": "post-conflict",
-    "count": 2
-  },
-  {
-    "topic": "standard",
-    "count": 2
-  },
-  {
-    "topic": "court-decision",
-    "count": 2
-  },
-  {
-    "topic": "home",
-    "count": 2
-  },
-  {
-    "topic": "joseph-tomb",
-    "count": 2
-  },
-  {
-    "topic": "disaster-relief",
-    "count": 2
-  },
-  {
-    "topic": "financing",
-    "count": 2
-  },
-  {
-    "topic": "military-alert",
-    "count": 2
-  },
-  {
-    "topic": "international-justice",
-    "count": 2
-  },
-  {
-    "topic": "military-modernization",
-    "count": 2
-  },
-  {
-    "topic": "executive-order",
-    "count": 2
-  },
-  {
-    "topic": "art-heist",
-    "count": 2
-  },
-  {
-    "topic": "police-violence",
-    "count": 2
-  },
-  {
-    "topic": "travel",
-    "count": 2
-  },
-  {
-    "topic": "detention-facility",
-    "count": 2
-  },
-  {
-    "topic": "central-asia",
-    "count": 2
-  },
-  {
-    "topic": "strategic-competition",
-    "count": 2
-  },
-  {
-    "topic": "israeli-force",
-    "count": 2
-  },
-  {
-    "topic": "displaced-person",
-    "count": 2
-  },
-  {
-    "topic": "gaza-city",
-    "count": 2
-  },
-  {
-    "topic": "niamey",
-    "count": 2
-  },
-  {
-    "topic": "reliability",
-    "count": 2
-  },
-  {
-    "topic": "mutiny",
-    "count": 2
-  },
-  {
-    "topic": "junta",
-    "count": 2
-  },
-  {
-    "topic": "red-cross",
-    "count": 2
-  },
-  {
-    "topic": "detainee",
-    "count": 2
-  },
-  {
-    "topic": "mass-casualty",
-    "count": 2
-  },
-  {
-    "topic": "uk-policy",
-    "count": 2
-  },
-  {
-    "topic": "arms-embargo",
-    "count": 2
-  },
-  {
-    "topic": "athletic",
-    "count": 2
-  },
-  {
-    "topic": "gun-violence",
-    "count": 2
-  },
-  {
-    "topic": "mass-shooting",
-    "count": 2
-  },
-  {
-    "topic": "military-intervention",
-    "count": 2
   },
   {
     "topic": "drone-manufacturing",
@@ -4600,6 +4336,10 @@
     "count": 2
   },
   {
+    "topic": "bosnia",
+    "count": 2
+  },
+  {
     "topic": "repatriation",
     "count": 2
   },
@@ -4613,6 +4353,10 @@
   },
   {
     "topic": "military-preparedness",
+    "count": 2
+  },
+  {
+    "topic": "tragedy",
     "count": 2
   },
   {
@@ -4716,11 +4460,19 @@
     "count": 2
   },
   {
+    "topic": "economic-warfare",
+    "count": 2
+  },
+  {
     "topic": "transport-disruption",
     "count": 2
   },
   {
     "topic": "dnipropetrovsk",
+    "count": 2
+  },
+  {
+    "topic": "movement-restriction",
     "count": 2
   },
   {
@@ -4741,6 +4493,10 @@
   },
   {
     "topic": "hormuz-strait",
+    "count": 2
+  },
+  {
+    "topic": "petroleum",
     "count": 2
   },
   {
@@ -5104,6 +4860,10 @@
     "count": 2
   },
   {
+    "topic": "oil-trade",
+    "count": 2
+  },
+  {
     "topic": "conflict-escalation",
     "count": 2
   },
@@ -5376,6 +5136,10 @@
     "count": 2
   },
   {
+    "topic": "idf",
+    "count": 2
+  },
+  {
     "topic": "lebanon-conflict",
     "count": 2
   },
@@ -5452,6 +5216,10 @@
     "count": 2
   },
   {
+    "topic": "fuel-shortage",
+    "count": 2
+  },
+  {
     "topic": "data-privacy",
     "count": 2
   },
@@ -5496,6 +5264,10 @@
     "count": 2
   },
   {
+    "topic": "arabian-sea",
+    "count": 2
+  },
+  {
     "topic": "non-proliferation",
     "count": 2
   },
@@ -5509,6 +5281,10 @@
   },
   {
     "topic": "congo",
+    "count": 2
+  },
+  {
+    "topic": "earthquake",
     "count": 2
   },
   {
@@ -5593,6 +5369,10 @@
   },
   {
     "topic": "xinjiang",
+    "count": 2
+  },
+  {
+    "topic": "regional-cooperation",
     "count": 2
   },
   {
@@ -5748,6 +5528,10 @@
     "count": 2
   },
   {
+    "topic": "mig-29",
+    "count": 2
+  },
+  {
     "topic": "space-militarization",
     "count": 2
   },
@@ -5797,6 +5581,10 @@
   },
   {
     "topic": "kennedy-center",
+    "count": 2
+  },
+  {
+    "topic": "fpv",
     "count": 2
   },
   {
@@ -5920,6 +5708,10 @@
     "count": 2
   },
   {
+    "topic": "russia-military",
+    "count": 2
+  },
+  {
     "topic": "military-command",
     "count": 2
   },
@@ -5949,6 +5741,10 @@
   },
   {
     "topic": "flash-flood",
+    "count": 2
+  },
+  {
+    "topic": "demographic",
     "count": 2
   },
   {
@@ -6037,6 +5833,10 @@
   },
   {
     "topic": "basij",
+    "count": 2
+  },
+  {
+    "topic": "visa",
     "count": 2
   },
   {
@@ -6244,6 +6044,10 @@
     "count": 2
   },
   {
+    "topic": "belgium",
+    "count": 2
+  },
+  {
     "topic": "capital-market",
     "count": 2
   },
@@ -6436,6 +6240,10 @@
     "count": 2
   },
   {
+    "topic": "kurdish",
+    "count": 2
+  },
+  {
     "topic": "checkpoint",
     "count": 2
   },
@@ -6500,402 +6308,6 @@
     "count": 2
   },
   {
-    "topic": "uav-operator",
-    "count": 1
-  },
-  {
-    "topic": "belgorod",
-    "count": 1
-  },
-  {
-    "topic": "aid-restriction",
-    "count": 1
-  },
-  {
-    "topic": "organization-dissolution",
-    "count": 1
-  },
-  {
-    "topic": "global-trend",
-    "count": 1
-  },
-  {
-    "topic": "missile-supply",
-    "count": 1
-  },
-  {
-    "topic": "asic",
-    "count": 1
-  },
-  {
-    "topic": "hardware-security",
-    "count": 1
-  },
-  {
-    "topic": "threat-analysi",
-    "count": 1
-  },
-  {
-    "topic": "sdf",
-    "count": 1
-  },
-  {
-    "topic": "diego-garcia",
-    "count": 1
-  },
-  {
-    "topic": "geoint",
-    "count": 1
-  },
-  {
-    "topic": "ratcliffe",
-    "count": 1
-  },
-  {
-    "topic": "fleet-expansion",
-    "count": 1
-  },
-  {
-    "topic": "emergency-planning",
-    "count": 1
-  },
-  {
-    "topic": "environmental-hazard",
-    "count": 1
-  },
-  {
-    "topic": "russia-economy",
-    "count": 1
-  },
-  {
-    "topic": "dissolution",
-    "count": 1
-  },
-  {
-    "topic": "political-integration",
-    "count": 1
-  },
-  {
-    "topic": "uk-government",
-    "count": 1
-  },
-  {
-    "topic": "tungsten-mining",
-    "count": 1
-  },
-  {
-    "topic": "critical-mineral",
-    "count": 1
-  },
-  {
-    "topic": "industrial-strategy",
-    "count": 1
-  },
-  {
-    "topic": "hospital-fire",
-    "count": 1
-  },
-  {
-    "topic": "expeditionary-sea-base",
-    "count": 1
-  },
-  {
-    "topic": "fleet-deployment",
-    "count": 1
-  },
-  {
-    "topic": "colombia",
-    "count": 1
-  },
-  {
-    "topic": "relief",
-    "count": 1
-  },
-  {
-    "topic": "custody",
-    "count": 1
-  },
-  {
-    "topic": "strategic-policy",
-    "count": 1
-  },
-  {
-    "topic": "military-doctrine",
-    "count": 1
-  },
-  {
-    "topic": "monitoring",
-    "count": 1
-  },
-  {
-    "topic": "operational-security",
-    "count": 1
-  },
-  {
-    "topic": "industrial-facility",
-    "count": 1
-  },
-  {
-    "topic": "targeted-operation",
-    "count": 1
-  },
-  {
-    "topic": "defense-ministry",
-    "count": 1
-  },
-  {
-    "topic": "public-diplomacy",
-    "count": 1
-  },
-  {
-    "topic": "designation",
-    "count": 1
-  },
-  {
-    "topic": "regional-threat",
-    "count": 1
-  },
-  {
-    "topic": "drone-intercept",
-    "count": 1
-  },
-  {
-    "topic": "destroyed-facility",
-    "count": 1
-  },
-  {
-    "topic": "warehouse",
-    "count": 1
-  },
-  {
-    "topic": "political-demonstration",
-    "count": 1
-  },
-  {
-    "topic": "uragan-mlr",
-    "count": 1
-  },
-  {
-    "topic": "severe-weather",
-    "count": 1
-  },
-  {
-    "topic": "tornado",
-    "count": 1
-  },
-  {
-    "topic": "canal-infrastructure",
-    "count": 1
-  },
-  {
-    "topic": "cargo-transport",
-    "count": 1
-  },
-  {
-    "topic": "middle-east-geopolitic",
-    "count": 1
-  },
-  {
-    "topic": "facility-expansion",
-    "count": 1
-  },
-  {
-    "topic": "aircraft-testing",
-    "count": 1
-  },
-  {
-    "topic": "strategic-deterrence",
-    "count": 1
-  },
-  {
-    "topic": "naval-acquisition",
-    "count": 1
-  },
-  {
-    "topic": "remote-operation",
-    "count": 1
-  },
-  {
-    "topic": "vehicle-system",
-    "count": 1
-  },
-  {
-    "topic": "space-policy",
-    "count": 1
-  },
-  {
-    "topic": "strategic-bomber",
-    "count": 1
-  },
-  {
-    "topic": "femicide",
-    "count": 1
-  },
-  {
-    "topic": "cameroon",
-    "count": 1
-  },
-  {
-    "topic": "violence-against-women",
-    "count": 1
-  },
-  {
-    "topic": "monsoon",
-    "count": 1
-  },
-  {
-    "topic": "memphi",
-    "count": 1
-  },
-  {
-    "topic": "arms-deal",
-    "count": 1
-  },
-  {
-    "topic": "kite",
-    "count": 1
-  },
-  {
-    "topic": "balloon",
-    "count": 1
-  },
-  {
-    "topic": "artemi",
-    "count": 1
-  },
-  {
-    "topic": "lunar-exploration",
-    "count": 1
-  },
-  {
-    "topic": "covid-19",
-    "count": 1
-  },
-  {
-    "topic": "vaccine",
-    "count": 1
-  },
-  {
-    "topic": "blue-nile",
-    "count": 1
-  },
-  {
-    "topic": "military-personnel",
-    "count": 1
-  },
-  {
-    "topic": "operational-strike",
-    "count": 1
-  },
-  {
-    "topic": "china-kyrgyzstan-relation",
-    "count": 1
-  },
-  {
-    "topic": "diplomatic-cooperation",
-    "count": 1
-  },
-  {
-    "topic": "bilateral-partnership",
-    "count": 1
-  },
-  {
-    "topic": "water-dispute",
-    "count": 1
-  },
-  {
-    "topic": "nile-river",
-    "count": 1
-  },
-  {
-    "topic": "resource-competition",
-    "count": 1
-  },
-  {
-    "topic": "glacier",
-    "count": 1
-  },
-  {
-    "topic": "ground-attack",
-    "count": 1
-  },
-  {
-    "topic": "italian-navy",
-    "count": 1
-  },
-  {
-    "topic": "palestinian-village",
-    "count": 1
-  },
-  {
-    "topic": "burqa",
-    "count": 1
-  },
-  {
-    "topic": "israeli-military",
-    "count": 1
-  },
-  {
-    "topic": "south-lebanon",
-    "count": 1
-  },
-  {
-    "topic": "delivery-worker",
-    "count": 1
-  },
-  {
-    "topic": "tal-al-hawa",
-    "count": 1
-  },
-  {
-    "topic": "palestinian-death",
-    "count": 1
-  },
-  {
-    "topic": "gendarmerie",
-    "count": 1
-  },
-  {
-    "topic": "kimba-tahirou",
-    "count": 1
-  },
-  {
-    "topic": "gasoline-production",
-    "count": 1
-  },
-  {
-    "topic": "energy-sector",
-    "count": 1
-  },
-  {
-    "topic": "darfur",
-    "count": 1
-  },
-  {
-    "topic": "kyrgyzstan",
-    "count": 1
-  },
-  {
-    "topic": "sco-summit",
-    "count": 1
-  },
-  {
-    "topic": "canoe-sprint",
-    "count": 1
-  },
-  {
-    "topic": "world-championship",
-    "count": 1
-  },
-  {
-    "topic": "political-unrest",
-    "count": 1
-  },
-  {
-    "topic": "uzbekistan",
-    "count": 1
-  },
-  {
     "topic": "supertanker",
     "count": 1
   },
@@ -6913,6 +6325,10 @@
   },
   {
     "topic": "intrusion",
+    "count": 1
+  },
+  {
+    "topic": "xizang",
     "count": 1
   },
   {
@@ -7184,6 +6600,10 @@
     "count": 1
   },
   {
+    "topic": "gaza-city",
+    "count": 1
+  },
+  {
     "topic": "hay",
     "count": 1
   },
@@ -7193,6 +6613,10 @@
   },
   {
     "topic": "tripoli",
+    "count": 1
+  },
+  {
+    "topic": "uk-policy",
     "count": 1
   },
   {
@@ -7297,6 +6721,10 @@
   },
   {
     "topic": "housing-market",
+    "count": 1
+  },
+  {
+    "topic": "gun-violence",
     "count": 1
   },
   {
@@ -7544,6 +6972,10 @@
     "count": 1
   },
   {
+    "topic": "red-cross",
+    "count": 1
+  },
+  {
     "topic": "ukrainian-military",
     "count": 1
   },
@@ -7748,11 +7180,19 @@
     "count": 1
   },
   {
+    "topic": "mutiny",
+    "count": 1
+  },
+  {
     "topic": "space-education",
     "count": 1
   },
   {
     "topic": "space-telescope",
+    "count": 1
+  },
+  {
+    "topic": "israeli-force",
     "count": 1
   },
   {
@@ -7968,6 +7408,10 @@
     "count": 1
   },
   {
+    "topic": "disaster-relief",
+    "count": 1
+  },
+  {
     "topic": "media-engagement",
     "count": 1
   },
@@ -8040,11 +7484,23 @@
     "count": 1
   },
   {
+    "topic": "cargo-incident",
+    "count": 1
+  },
+  {
     "topic": "iran-us-relation",
     "count": 1
   },
   {
     "topic": "talisman-sabre",
+    "count": 1
+  },
+  {
+    "topic": "lpg",
+    "count": 1
+  },
+  {
+    "topic": "evasion",
     "count": 1
   },
   {
@@ -8069,6 +7525,10 @@
   },
   {
     "topic": "spending",
+    "count": 1
+  },
+  {
+    "topic": "international-justice",
     "count": 1
   },
   {
@@ -8225,6 +7685,10 @@
   },
   {
     "topic": "military-coup",
+    "count": 1
+  },
+  {
+    "topic": "niamey",
     "count": 1
   },
   {
@@ -8501,6 +7965,10 @@
   },
   {
     "topic": "glacial-collapse",
+    "count": 1
+  },
+  {
+    "topic": "art-heist",
     "count": 1
   },
   {
@@ -8860,6 +8328,10 @@
     "count": 1
   },
   {
+    "topic": "integration",
+    "count": 1
+  },
+  {
     "topic": "military-statement",
     "count": 1
   },
@@ -9100,6 +8572,10 @@
     "count": 1
   },
   {
+    "topic": "gulf-of-mexico",
+    "count": 1
+  },
+  {
     "topic": "tuberculosi",
     "count": 1
   },
@@ -9113,6 +8589,10 @@
   },
   {
     "topic": "arms-depot",
+    "count": 1
+  },
+  {
+    "topic": "idlib",
     "count": 1
   },
   {
@@ -9716,6 +9196,10 @@
     "count": 1
   },
   {
+    "topic": "detention-facility",
+    "count": 1
+  },
+  {
     "topic": "wealth-inequality",
     "count": 1
   },
@@ -9804,6 +9288,10 @@
     "count": 1
   },
   {
+    "topic": "financing",
+    "count": 1
+  },
+  {
     "topic": "nuclear-threat",
     "count": 1
   },
@@ -9829,6 +9317,10 @@
   },
   {
     "topic": "security-infrastructure",
+    "count": 1
+  },
+  {
+    "topic": "military-modernization",
     "count": 1
   },
   {
@@ -9937,6 +9429,10 @@
   },
   {
     "topic": "european-troop",
+    "count": 1
+  },
+  {
+    "topic": "military-intervention",
     "count": 1
   },
   {
@@ -10145,6 +9641,10 @@
   },
   {
     "topic": "border-operation",
+    "count": 1
+  },
+  {
+    "topic": "pearl-harbor",
     "count": 1
   },
   {
@@ -10568,6 +10068,10 @@
     "count": 1
   },
   {
+    "topic": "post-conflict",
+    "count": 1
+  },
+  {
     "topic": "settler-colonialism",
     "count": 1
   },
@@ -10792,6 +10296,10 @@
     "count": 1
   },
   {
+    "topic": "central-asia",
+    "count": 1
+  },
+  {
     "topic": "mineral",
     "count": 1
   },
@@ -10805,6 +10313,10 @@
   },
   {
     "topic": "information",
+    "count": 1
+  },
+  {
+    "topic": "reliability",
     "count": 1
   },
   {
@@ -10964,6 +10476,10 @@
     "count": 1
   },
   {
+    "topic": "court-decision",
+    "count": 1
+  },
+  {
     "topic": "regional-integration",
     "count": 1
   },
@@ -11013,6 +10529,10 @@
   },
   {
     "topic": "container-loss",
+    "count": 1
+  },
+  {
+    "topic": "standard",
     "count": 1
   },
   {
@@ -11197,6 +10717,10 @@
   },
   {
     "topic": "kobane",
+    "count": 1
+  },
+  {
+    "topic": "detainee",
     "count": 1
   },
   {
@@ -11620,6 +11144,10 @@
     "count": 1
   },
   {
+    "topic": "strategic-competition",
+    "count": 1
+  },
+  {
     "topic": "senate-delegation",
     "count": 1
   },
@@ -11941,6 +11469,10 @@
   },
   {
     "topic": "mail-voting",
+    "count": 1
+  },
+  {
+    "topic": "police-violence",
     "count": 1
   },
   {
@@ -12288,6 +11820,10 @@
     "count": 1
   },
   {
+    "topic": "mass-casualty",
+    "count": 1
+  },
+  {
     "topic": "cryptocurrency",
     "count": 1
   },
@@ -12417,6 +11953,10 @@
   },
   {
     "topic": "fundraiser",
+    "count": 1
+  },
+  {
+    "topic": "home",
     "count": 1
   },
   {
@@ -12689,6 +12229,10 @@
   },
   {
     "topic": "military-propaganda",
+    "count": 1
+  },
+  {
+    "topic": "athletic",
     "count": 1
   },
   {
@@ -13044,6 +12588,10 @@
     "count": 1
   },
   {
+    "topic": "family",
+    "count": 1
+  },
+  {
     "topic": "child-casualty",
     "count": 1
   },
@@ -13164,6 +12712,10 @@
     "count": 1
   },
   {
+    "topic": "displaced-person",
+    "count": 1
+  },
+  {
     "topic": "replenishment-at-sea",
     "count": 1
   },
@@ -13237,6 +12789,10 @@
   },
   {
     "topic": "aegis-system",
+    "count": 1
+  },
+  {
+    "topic": "asylum",
     "count": 1
   },
   {
@@ -13429,6 +12985,10 @@
   },
   {
     "topic": "grid-inefficiency",
+    "count": 1
+  },
+  {
+    "topic": "mass-shooting",
     "count": 1
   },
   {
@@ -14208,6 +13768,10 @@
     "count": 1
   },
   {
+    "topic": "unrwa",
+    "count": 1
+  },
+  {
     "topic": "unctad",
     "count": 1
   },
@@ -14776,6 +14340,10 @@
     "count": 1
   },
   {
+    "topic": "travel",
+    "count": 1
+  },
+  {
     "topic": "french-diplomacy",
     "count": 1
   },
@@ -14960,6 +14528,10 @@
     "count": 1
   },
   {
+    "topic": "executive-order",
+    "count": 1
+  },
+  {
     "topic": "clemency",
     "count": 1
   },
@@ -15133,6 +14705,10 @@
   },
   {
     "topic": "decommissioned",
+    "count": 1
+  },
+  {
+    "topic": "virginia-class",
     "count": 1
   },
   {
@@ -15528,6 +15104,10 @@
     "count": 1
   },
   {
+    "topic": "military-alert",
+    "count": 1
+  },
+  {
     "topic": "amhara",
     "count": 1
   },
@@ -15665,6 +15245,14 @@
   },
   {
     "topic": "petro-china",
+    "count": 1
+  },
+  {
+    "topic": "junta",
+    "count": 1
+  },
+  {
+    "topic": "land-dispute",
     "count": 1
   },
   {
@@ -15808,6 +15396,10 @@
     "count": 1
   },
   {
+    "topic": "oil-spill",
+    "count": 1
+  },
+  {
     "topic": "umm-al-quwain",
     "count": 1
   },
@@ -15853,6 +15445,10 @@
   },
   {
     "topic": "labour-solidarity",
+    "count": 1
+  },
+  {
+    "topic": "arms-embargo",
     "count": 1
   },
   {

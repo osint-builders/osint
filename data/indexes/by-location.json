@@ -1,31 +1,31 @@
 [
   {
     "country": "United States",
-    "count": 443
+    "count": 427
   },
   {
     "country": "Ukraine",
-    "count": 356
+    "count": 339
   },
   {
     "country": "Iran",
-    "count": 171
+    "count": 166
   },
   {
     "country": "Palestine",
-    "count": 160
+    "count": 151
   },
   {
     "country": "Russia",
-    "count": 136
+    "count": 122
   },
   {
     "country": "Yemen",
-    "count": 114
+    "count": 113
   },
   {
     "country": "China",
-    "count": 99
+    "count": 93
   },
   {
     "country": "Saudi Arabia",
@@ -36,32 +36,32 @@
     "count": 65
   },
   {
-    "country": "United Kingdom",
-    "count": 59
-  },
-  {
     "country": "Germany",
-    "count": 58
+    "count": 57
   },
   {
-    "country": "Lebanon",
-    "count": 44
+    "country": "United Kingdom",
+    "count": 57
   },
   {
     "country": "Taiwan",
-    "count": 43
+    "count": 41
   },
   {
-    "country": "Syria",
-    "count": 42
+    "country": "Lebanon",
+    "count": 39
   },
   {
     "country": "Israel",
     "count": 39
   },
   {
-    "country": "United Arab Emirates",
+    "country": "Syria",
     "count": 37
+  },
+  {
+    "country": "United Arab Emirates",
+    "count": 36
   },
   {
     "country": "France",
@@ -80,11 +80,11 @@
     "count": 23
   },
   {
-    "country": "USA",
-    "count": 19
+    "country": "Philippines",
+    "count": 18
   },
   {
-    "country": "Philippines",
+    "country": "USA",
     "count": 18
   },
   {
@@ -96,32 +96,20 @@
     "count": 16
   },
   {
-    "country": "North Korea",
-    "count": 14
-  },
-  {
     "country": "Canada",
     "count": 14
   },
   {
-    "country": "Jordan",
-    "count": 12
+    "country": "North Korea",
+    "count": 13
   },
   {
-    "country": "Spain",
+    "country": "Jordan",
     "count": 11
   },
   {
     "country": "Hong Kong",
     "count": 11
-  },
-  {
-    "country": "Greece",
-    "count": 10
-  },
-  {
-    "country": "Belgium",
-    "count": 10
   },
   {
     "country": "Ireland",
@@ -136,23 +124,19 @@
     "count": 10
   },
   {
-    "country": "Nepal",
+    "country": "Spain",
     "count": 9
   },
   {
-    "country": "Pakistan",
-    "count": 8
-  },
-  {
-    "country": "Palestinian Territories",
-    "count": 8
-  },
-  {
-    "country": "Ethiopia",
-    "count": 8
+    "country": "Belgium",
+    "count": 9
   },
   {
     "country": "Turkey",
+    "count": 8
+  },
+  {
+    "country": "Greece",
     "count": 8
   },
   {
@@ -168,7 +152,7 @@
     "count": 8
   },
   {
-    "country": "Oman",
+    "country": "Nepal",
     "count": 7
   },
   {
@@ -184,12 +168,20 @@
     "count": 7
   },
   {
+    "country": "Palestinian Territories",
+    "count": 7
+  },
+  {
+    "country": "Pakistan",
+    "count": 7
+  },
+  {
     "country": "South Africa",
     "count": 7
   },
   {
-    "country": "International Waters",
-    "count": 6
+    "country": "Ethiopia",
+    "count": 7
   },
   {
     "country": "Myanmar",
@@ -201,6 +193,10 @@
   },
   {
     "country": "Mali",
+    "count": 6
+  },
+  {
+    "country": "Oman",
     "count": 6
   },
   {
@@ -236,28 +232,12 @@
     "count": 5
   },
   {
-    "country": "Middle East",
+    "country": "International Waters",
     "count": 5
   },
   {
-    "country": "Afghanistan",
-    "count": 4
-  },
-  {
-    "country": "Sudan",
-    "count": 4
-  },
-  {
-    "country": "Palestinian Territory",
-    "count": 4
-  },
-  {
-    "country": "Netherlands",
-    "count": 4
-  },
-  {
-    "country": "Indonesia",
-    "count": 4
+    "country": "Middle East",
+    "count": 5
   },
   {
     "country": "Kuwait",
@@ -300,14 +280,6 @@
     "count": 4
   },
   {
-    "country": "Iran/Oman",
-    "count": 3
-  },
-  {
-    "country": "Serbia",
-    "count": 3
-  },
-  {
     "country": "Algeria",
     "count": 3
   },
@@ -328,6 +300,10 @@
     "count": 3
   },
   {
+    "country": "Indonesia",
+    "count": 3
+  },
+  {
     "country": "Bolivia",
     "count": 3
   },
@@ -344,8 +320,8 @@
     "count": 3
   },
   {
-    "country": "Austria",
-    "count": 2
+    "country": "Afghanistan",
+    "count": 3
   },
   {
     "country": "Luxembourg",
@@ -361,6 +337,14 @@
   },
   {
     "country": "Hungary",
+    "count": 2
+  },
+  {
+    "country": "Sudan",
+    "count": 2
+  },
+  {
+    "country": "Iran/Oman",
     "count": 2
   },
   {
@@ -380,6 +364,10 @@
     "count": 2
   },
   {
+    "country": "Serbia",
+    "count": 2
+  },
+  {
     "country": "Vietnam",
     "count": 2
   },
@@ -393,6 +381,10 @@
   },
   {
     "country": "Tunisia",
+    "count": 2
+  },
+  {
+    "country": "Netherlands",
     "count": 2
   },
   {
@@ -414,34 +406,6 @@
   {
     "country": "UAE",
     "count": 2
-  },
-  {
-    "country": "Iran/USA",
-    "count": 1
-  },
-  {
-    "country": "Iran/UAE",
-    "count": 1
-  },
-  {
-    "country": "British Indian Ocean Territory",
-    "count": 1
-  },
-  {
-    "country": "Colombia",
-    "count": 1
-  },
-  {
-    "country": "Cameroon",
-    "count": 1
-  },
-  {
-    "country": "Malta",
-    "count": 1
-  },
-  {
-    "country": "Uzbekistan",
-    "count": 1
   },
   {
     "country": "Cyprus",
@@ -524,6 +488,10 @@
     "count": 1
   },
   {
+    "country": "Austria",
+    "count": 1
+  },
+  {
     "country": "Africa (Regional)",
     "count": 1
   },
@@ -549,6 +517,10 @@
   },
   {
     "country": "Haiti",
+    "count": 1
+  },
+  {
+    "country": "Palestinian Territory",
     "count": 1
   },
   {
