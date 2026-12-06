@@ -1,20 +1,21 @@
 {
-  "last_updated": "2026-12-06T05:29:30.993Z",
+  "last_updated": "2026-12-06T22:01:01.584Z",
   "data_range": {
     "oldest_date": "2026-09-03",
-    "newest_date": "2026-11-26"
+    "newest_date": "2026-12-06"
   },
   "statistics": {
-    "total_events": 4224,
+    "total_events": 4225,
     "events_by_month": {
       "2026-09": 4080,
       "2026-10": 121,
-      "2026-11": 23
+      "2026-11": 23,
+      "2026-12": 1
     },
     "events_by_source": {
       "ABC News (@ABC)": 86,
       "BBC World News (@BBCWorld)": 105,
-      "AP News (@AP)": 35,
+      "AP News (@AP)": 36,
       "Taiwan News": 8,
       "Xinhua News": 5,
       "Institute for the Study of War": 12,
@@ -175,7 +176,7 @@
       "Ukrinform War (ukrinform.net)": 5
     },
     "media_files": {
-      "images": 784,
+      "images": 785,
       "videos": 0
     }
   },
@@ -223,7 +224,8 @@
     "2026-11-20": 1,
     "2026-11-21": 1,
     "2026-11-24": 1,
-    "2026-11-26": 1
+    "2026-11-26": 1,
+    "2026-12-06": 1
   },
-  "average_confidence": 0.7850832318310943
+  "average_confidence": 0.7850081168831109
 }

@@ -123806,5 +123806,52 @@
     ],
     "link_preview_image": "https://ichef.bbci.co.uk/news/1024/branded_news/20f7/live/d0e75f10-e9e6-11f1-ab41-f1f84c0c758a.jpg",
     "image_origin": "article"
+  },
+  {
+    "id": "evt_123180910534225920",
+    "title": "U.S. Military Says Incorrect Targeting Led to F-16 Ejection Near Strait of Hormuz",
+    "summary": "AP News (@AP) reports that U.S. Central Command attributed an F-16 emergency ejection near the Strait of Hormuz to incorrect targeting by another U.S. aircraft. The attribution remains preliminary, and the military says a full investigation continues.",
+    "date_event": null,
+    "date_published": "2026-12-06T20:57:00Z",
+    "geo": {
+      "lat": 26.4494061,
+      "lon": 56.2027702,
+      "location_name": "Strait of Hormuz",
+      "precision": "sea-area"
+    },
+    "topics": [
+      "f-16",
+      "friendly-fire",
+      "incorrect-targeting",
+      "strait-of-hormuz",
+      "centcom",
+      "iran"
+    ],
+    "confidence": 0.6,
+    "source_name": "AP News (@AP)",
+    "links": [
+      {
+        "url": "https://x.com/AP/status/2129683139626688529",
+        "label": "Queued AP post"
+      },
+      {
+        "url": "https://apnews.com/article/iran-hormuz-f16-friendly-fire-e422e4a81b3ca927623fa991d94f8b6c",
+        "label": "AP article (original report)"
+      },
+      {
+        "url": "https://www.cnbc.com/2026/12/06/us-military-f-16-middle-east-friendly-fire.html",
+        "label": "CNBC"
+      },
+      {
+        "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913",
+        "label": "ABC News live updates"
+      },
+      {
+        "url": "https://www.channelnewsasia.com/world/f-16-jet-went-down-after-incorrect-targeting-friendly-aircraft-us-military-says-6608216",
+        "label": "Channel News Asia"
+      }
+    ],
+    "link_preview_image": "https://pbs.twimg.com/card_img/2128813641713487873/L_UQVeQ4?format=jpg&name=800x419",
+    "image_origin": "article"
   }
 ]
