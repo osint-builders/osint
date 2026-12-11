@@ -30,6 +30,10 @@ Link to manifest or SCHEMA.md when direct evidence lives there.
 Cap: max 10 KB and 100 entries; orchestrator auto-prunes expired entries. Each entry carries an implicit expiry; when superseded by a manifest edit or your own rerun finding a different root cause, remove the old entry to keep the file fresh.
 
 <!-- entries below this line; newest first -->
+## 2026-12-11 07:15Z — Telegram channel preview pages expose post text without JavaScript
+
+Batch 5/7 (2026-12-11) fetched DDGeopolitics and geopolitics_prime posts from the public `https://t.me/s/<channel>` page with curl; each post's text sat in static HTML inside its `data-post` block. The `?embed=1` post URLs and the `t.me/<channel>/<id>` URLs returned no text, which is why earlier Telegram entries judged the source unscrapable. Next run: fetch `t.me/s/<channel>`, parse the `data-post="<channel>/<id>"` block and its `tgme_widget_message_text` div, and read the `datetime` attribute for publication time.
+
 ## 2026-10-01 04:36Z — Batch 2/11: Telegram sources remain inaccessible
 
 Batch 2/11 processed six candidates across telegram-generalstaffzsu, telegram-geopolitics-prime, and telegram-intelslava. curl returned Telegram page shells without post text, agent-browser installation failed with npm EACCES, and no authenticated Telegram API credentials existed; all three tips archived to processed/ with zero events. Consistent with 2026-09-15 through 2026-09-29 findings. Maintainers should mark all telegram-* sources as `archived` in manifest until authenticated Telegram client available.
