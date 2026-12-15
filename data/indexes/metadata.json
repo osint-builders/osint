@@ -87802,5 +87802,99 @@
     ],
     "link_preview_image": "https://pbs.twimg.com/card_img/2128813641713487873/L_UQVeQ4?format=jpg&name=800x419",
     "image_origin": "article"
+  },
+  {
+    "id": "evt_126284844765315072",
+    "title": "Armed Forces of the Philippines (@TeamAFP) reports nationwide security coordination before the Vice President impeachment verdict",
+    "summary": "Armed Forces of the Philippines (@TeamAFP) reports that the AFP closely coordinates with the Philippine National Police to monitor peace and order ahead of the impeachment proceedings against Vice President Sara Duterte. The statement from Chief of Staff General Antonio G. Nafarrete urges restraint and says the AFP stands ready to support police when needed.",
+    "date_event": null,
+    "date_published": "2026-12-15T10:37:48Z",
+    "geo": {
+      "lat": 14.5736108,
+      "lon": 121.0329706,
+      "location_name": "Metro Manila, Philippines",
+      "precision": "region",
+      "country": "Philippines",
+      "region": "Metro Manila"
+    },
+    "topics": [
+      "impeachment",
+      "civil-military-relations",
+      "philippines",
+      "armed-forces",
+      "security-preparations",
+      "protest-policing"
+    ],
+    "confidence": 0.8,
+    "source_name": "Armed Forces of the Philippines (@TeamAFP)",
+    "links": [
+      {
+        "url": "https://x.com/TeamAFP/status/2132787200878387470",
+        "label": "AFP original post (queued candidate and first report)"
+      },
+      {
+        "url": "https://newsinfo.inquirer.net/2358212/dnd-sees-no-security-threats-ahead-of-vp-impeachment-verdict",
+        "label": "Inquirer report"
+      },
+      {
+        "url": "https://www.gmanetwork.com/news/topstories/nation/1012697/afp-to-assist-pnp-in-securing-vp-sara-impeachment-verdict-day-if-needed-teodoro/story/",
+        "label": "GMA News report"
+      },
+      {
+        "url": "https://www.pna.gov.ph/article/pnp-on-full-alert-for-vp-impeachment-verdict",
+        "label": "Philippine News Agency report"
+      },
+      {
+        "url": "https://www.philstar.com/headlines/2026/12/15/2577010/pnp-places-entire-country-under-full-alert-ahead-sara-duterte-impeachment-verdict",
+        "label": "Philstar report"
+      }
+    ],
+    "link_preview_image": "https://pbs.twimg.com/media/HZkupsDakAAMT7v.jpg",
+    "image_origin": "article"
+  },
+  {
+    "id": "evt_126285176924811264",
+    "title": "BelTA Reports a Bus Convoy of Ukrainian Prisoners of War Leaving Gomel Airport for the Border",
+    "summary": "BelTA reports that a bus convoy carrying Ukrainian prisoners of war left Gomel Airport for the Belarus-Ukraine border on December 15. The convoy heads toward the Novaya Guta crossing for a US-mediated 1,702-for-1,702 exchange. Novosti N, citing Novyny.LIVE, reports the same departure.",
+    "date_event": null,
+    "date_published": "2026-12-15T10:38:00Z",
+    "geo": {
+      "lat": 52.4238936,
+      "lon": 31.0131698,
+      "location_name": "Gomel, Belarus",
+      "precision": "city",
+      "country": "Belarus",
+      "region": "Gomel Region",
+      "city": "Gomel"
+    },
+    "topics": [
+      "prisoner-exchange",
+      "belarus",
+      "ukraine",
+      "russia",
+      "humanitarian"
+    ],
+    "confidence": 0.6,
+    "source_name": "War Translated (@wartranslated)",
+    "links": [
+      {
+        "url": "https://belta.by/politics/view/avtobusnaja-kolonna-s-ukrainskimi-voennoplennymi-otpravilas-iz-aeroporta-gomelja-v-prigranichje-815619-2026/",
+        "label": "Original report (BelTA)"
+      },
+      {
+        "url": "https://x.com/wartranslated/status/2132797281892229177",
+        "label": "Queued candidate (War Translated)"
+      },
+      {
+        "url": "https://novosti-n.org/news/Krupnejshyj-obmen-plennimy-avtobusi-s-ukraynczamy-napravlyayutsya-yz-Gomelya-k-granycze-foto--350817",
+        "label": "Novosti N citing Novyny.LIVE"
+      },
+      {
+        "url": "https://en.interfax.com.ua/news/general/1252362.html",
+        "label": "Interfax-Ukraine"
+      }
+    ],
+    "link_preview_image": "https://img.belta.by/images/storage/news/with_archive/2026/000020_1797332720_815619_big.jpg",
+    "image_origin": "article"
   }
 ]
