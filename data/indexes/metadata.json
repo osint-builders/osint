@@ -87896,5 +87896,66 @@
     ],
     "link_preview_image": "https://img.belta.by/images/storage/news/with_archive/2026/000020_1797332720_815619_big.jpg",
     "image_origin": "article"
+  },
+  {
+    "id": "evt_126579186352533504",
+    "title": "Ukrinform War (ukrinform.net) Reports Russian Strike on Kropyvnytskyi Residential Building Kills Two",
+    "summary": "Ukrinform War (ukrinform.net) reports that a Russian strike hit a residential building in Kropyvnytskyi overnight, starting a fire. Rescuers reportedly found the bodies of two people while extinguishing the blaze.",
+    "date_event": null,
+    "date_published": "2026-12-16T06:45:00Z",
+    "geo": {
+      "lat": 48.5105805,
+      "lon": 32.2656283,
+      "location_name": "Kropyvnytskyi, Ukraine",
+      "precision": "city",
+      "country": "Ukraine",
+      "region": "Kirovohrad Oblast",
+      "city": "Kropyvnytskyi"
+    },
+    "topics": [
+      "armed-conflict",
+      "civilian-casualty",
+      "russia-ukraine-war"
+    ],
+    "confidence": 0.6,
+    "source_name": "Ukrinform War (ukrinform.net)",
+    "links": [
+      {
+        "url": "https://www.ukrinform.net/rubric-ato/4195715-russian-strike-hits-residential-building-in-kropyvnytskyi-overnight-killing-two.html",
+        "label": "Ukrinform article"
+      }
+    ],
+    "link_preview_image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1797400641-621.png",
+    "image_origin": "article"
+  },
+  {
+    "id": "evt_126579186402865152",
+    "title": "Ukrinform War (ukrinform.net) Reports Russian Missile and Drone Attacks Kill Two in Dnipropetrovsk Oblast",
+    "summary": "Ukrinform War (ukrinform.net) reports that Russian missile and drone attacks killed two people across Dnipropetrovsk Oblast on December 16. The attacks also damaged rail infrastructure, residential windows, a school, and a tram in Dnipro.",
+    "date_event": null,
+    "date_published": "2026-12-16T06:28:00Z",
+    "geo": {
+      "lat": 48.662589,
+      "lon": 34.9501715,
+      "location_name": "Dnipropetrovsk Oblast, Ukraine",
+      "precision": "region",
+      "country": "Ukraine",
+      "region": "Dnipropetrovsk Oblast"
+    },
+    "topics": [
+      "armed-conflict",
+      "civilian-casualty",
+      "russia-ukraine-war"
+    ],
+    "confidence": 0.6,
+    "source_name": "Ukrinform War (ukrinform.net)",
+    "links": [
+      {
+        "url": "https://www.ukrinform.net/rubric-ato/4195714-two-people-killed-in-russian-attacks-on-dnipropetrovsk-region.html",
+        "label": "Ukrinform article"
+      }
+    ],
+    "link_preview_image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1797400032-216.jpg",
+    "image_origin": "article"
   }
 ]

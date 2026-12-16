@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-15T11:35:22.442Z",
+  "last_updated": "2026-12-16T07:05:34.155Z",
   "data_range": {
     "oldest_date": "2026-09-13",
-    "newest_date": "2026-12-15"
+    "newest_date": "2026-12-16"
   },
   "statistics": {
-    "total_events": 2987,
+    "total_events": 2989,
     "events_by_month": {
       "2026-09": 2840,
       "2026-10": 121,
       "2026-11": 23,
-      "2026-12": 3
+      "2026-12": 5
     },
     "events_by_source": {
       "BBG Originals (@BBGOriginals)": 26,
@@ -161,11 +161,11 @@
       "twitter-cnn": 1,
       "The Lookout North": 1,
       "Ministry of National Defense Taiwan": 1,
-      "Ukrinform War (ukrinform.net)": 5,
+      "Ukrinform War (ukrinform.net)": 7,
       "Armed Forces of the Philippines (@TeamAFP)": 1
     },
     "media_files": {
-      "images": 503,
+      "images": 505,
       "videos": 0
     }
   },
@@ -207,7 +207,8 @@
     "2026-11-24": 1,
     "2026-11-26": 1,
     "2026-12-06": 1,
-    "2026-12-15": 2
+    "2026-12-15": 2,
+    "2026-12-16": 2
   },
-  "average_confidence": 0.7851914414414395
+  "average_confidence": 0.7849831271091093
 }
