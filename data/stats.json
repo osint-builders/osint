@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-18T19:03:19.486Z",
+  "last_updated": "2026-12-19T18:35:11.534Z",
   "data_range": {
     "oldest_date": "2026-09-13",
-    "newest_date": "2026-12-16"
+    "newest_date": "2026-12-19"
   },
   "statistics": {
-    "total_events": 2989,
+    "total_events": 2990,
     "events_by_month": {
       "2026-09": 2840,
       "2026-10": 121,
       "2026-11": 23,
-      "2026-12": 5
+      "2026-12": 6
     },
     "events_by_source": {
       "BBG Originals (@BBGOriginals)": 26,
@@ -31,7 +31,7 @@
       "Sim Nasr (@SimNasr)": 54,
       "Clash Report (@ClashReport)": 170,
       "Bellum Acta (@BellumActaNews)": 61,
-      "Quds News Network (@QudsNen)": 122,
+      "Quds News Network (@QudsNen)": 123,
       "Serhii FLASH — Technologies (@serhii_flash)": 12,
       "Philippine Coast Guard (@CoastGuardPH)": 7,
       "Insider Paper (@insiderpaper)": 51,
@@ -165,7 +165,7 @@
       "Armed Forces of the Philippines (@TeamAFP)": 1
     },
     "media_files": {
-      "images": 505,
+      "images": 506,
       "videos": 0
     }
   },
@@ -208,7 +208,8 @@
     "2026-11-26": 1,
     "2026-12-06": 1,
     "2026-12-15": 2,
-    "2026-12-16": 2
+    "2026-12-16": 2,
+    "2026-12-19": 1
   },
-  "average_confidence": 0.7849831271091093
+  "average_confidence": 0.784822934232713
 }

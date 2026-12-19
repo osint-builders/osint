@@ -87957,5 +87957,45 @@
     ],
     "link_preview_image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1797400032-216.jpg",
     "image_origin": "article"
+  },
+  {
+    "id": "evt_127839919346302976",
+    "title": "Israeli Airstrike Hits a Residential Building in Nuseirat Refugee Camp, Central Gaza",
+    "summary": "Quds News Network reports an Israeli airstrike on a residential building in Nuseirat refugee camp, central Gaza Strip. Jfeed and Al-Khamisa report strikes near Farhoud Square in the same camp, with injuries and no death toll in the reviewed text.",
+    "date_event": null,
+    "date_published": "2026-12-19T18:00:11Z",
+    "geo": {
+      "lat": 31.4568543,
+      "lon": 34.3702491,
+      "location_name": "Nuseirat, Gaza Strip",
+      "precision": "city",
+      "country": "Palestine",
+      "region": "Gaza Strip",
+      "city": "Nuseirat"
+    },
+    "topics": [
+      "airstrike",
+      "gaza",
+      "nuseirat-camp",
+      "civilian-harm"
+    ],
+    "confidence": 0.5,
+    "source_name": "Quds News Network (@QudsNen)",
+    "links": [
+      {
+        "url": "https://t.me/QudsNen/248828",
+        "label": "Quds News Network Telegram post (original report)"
+      },
+      {
+        "url": "https://www.jfeed.com/latest-news/idf-jets-carry-out-at-least-4-airstrikes-in-nuseirat-camp-63200",
+        "label": "Jfeed report"
+      },
+      {
+        "url": "https://alkhamisa.com/%d8%ba%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84%d9%8a%d8%a9-%d8%aa%d8%b3%d8%aa%d9%87%d8%af%d9%81-%d9%85%d9%86%d8%a7%d8%b2%d9%84-%d9%81%d9%8a-%d9%85%d8%ae%d9%8a%d9%85-%d8%a7/",
+        "label": "Al-Khamisa report"
+      }
+    ],
+    "link_preview_image": "https://cdn4.telesco.pe/file/scVMznZAe-aq9_3m2Wuj9UmhX90C86tV3d2kC8tJcpMfTlwEnthIvZf3uUWAh-69eloRuWe6vI9n37ORwcA1zouh7P-QqLfowSxu8ev6Ii_qahxaIzymNAmEyd6PZ7007r-mk467dD-ihAmzZoAh0k_lkAHN_z3VqrXOhvgPviUcvWxgbDfqzBEofOPbjTKaiizYsP96LSiZt4dlZXSn3sbWbz54ew5SIBvK09XK8rV50Jw192iYdu1TorEl8g4Mo7wBy7NSRMmznz66umPYGCsw7KE7zotxaO6HvwmsA4TwXRnUOCXaADHufW2Mq1q7wn_inN3Ky95PArS7wrsecA.jpg",
+    "image_origin": "article"
   }
 ]
