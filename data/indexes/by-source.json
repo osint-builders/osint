@@ -1,794 +1,227 @@
 [
   {
-    "source_id": "twitter-bbgoriginals",
-    "source_name": "BBG Originals (@BBGOriginals)",
-    "count": 28,
-    "earliest_date": "2026-09-14T02:36:08Z",
-    "latest_date": "2026-09-30T21:32:00Z"
+    "source_id": "twitter-csis-korea-chair",
+    "source_name": "CSIS Korea Chair (@CSISKoreaChair)",
+    "count": 5,
+    "earliest_date": "2026-09-21T02:15:59.000Z",
+    "latest_date": "2026-09-30T17:50:30.000Z"
   },
   {
-    "source_id": "twitter-criticalthreats",
-    "source_name": "Critical Threats Project (@criticalthreats)",
-    "count": 22,
-    "earliest_date": "2026-09-14T02:30:10Z",
-    "latest_date": "2026-09-30T22:43:22Z"
+    "source_id": "twitter-cnnbrk",
+    "source_name": "cnnbrk (@cnnbrk)",
+    "count": 4,
+    "earliest_date": "2026-09-21T03:23:41.000Z",
+    "latest_date": "2026-10-31T01:30:17Z"
   },
   {
-    "source_id": "twitter-cnn",
-    "source_name": "CNN (@CNN)",
-    "count": 37,
-    "earliest_date": "2026-09-14T01:46:05Z",
-    "latest_date": "2026-11-16T23:07:40Z"
+    "source_id": "twitter-osinttechnical",
+    "source_name": "OSINT Technical (@Osinttechnical)",
+    "count": 20,
+    "earliest_date": "2026-09-21T01:49:52Z",
+    "latest_date": "2026-10-30T17:27:41Z"
+  },
+  {
+    "source_id": "twitter-scmpnews",
+    "source_name": "Scmpnews (@Scmpnews)",
+    "count": 42,
+    "earliest_date": "2026-09-21T02:23:42Z",
+    "latest_date": "2026-10-31T01:04:00Z"
+  },
+  {
+    "source_id": "twitter-taiwan-news-en",
+    "source_name": "Taiwan News (@TaiwanNewsEN)",
+    "count": 31,
+    "earliest_date": "2026-09-21T03:38:39Z",
+    "latest_date": "2026-10-01T04:30:51.000Z"
+  },
+  {
+    "source_id": "twitter-thestudyofwar",
+    "source_name": "Institute for the Study of War (@TheStudyofWar)",
+    "count": 31,
+    "earliest_date": "2026-09-21T02:12:32Z",
+    "latest_date": "2026-10-01T02:39:08Z"
   },
   {
     "source_id": "twitter-xinhua-news",
     "source_name": "Xinhua News (@XHNews)",
-    "count": 114,
-    "earliest_date": "2026-09-14T02:20:56Z",
+    "count": 65,
+    "earliest_date": "2026-09-21T03:34:32Z",
     "latest_date": "2026-10-30T21:35:28Z"
   },
   {
     "source_id": "telegram-united24media",
     "source_name": "UNITED24 Media (@United24media)",
-    "count": 102,
-    "earliest_date": "2026-09-14T03:39:01Z",
+    "count": 55,
+    "earliest_date": "2026-09-21T02:11:01Z",
     "latest_date": "2026-10-01T11:51:00Z"
   },
   {
-    "source_id": "twitter-scs-pi",
-    "source_name": "SCS Probing Initiative",
-    "count": 11,
-    "earliest_date": "2026-09-14T03:20:35Z",
-    "latest_date": "2026-10-01T11:40:20.000Z"
+    "source_id": "telegram-wagner-group-pmcr",
+    "source_name": "Wagner Z Group (@wagner_group_pmcr)",
+    "count": 12,
+    "earliest_date": "2026-09-21T02:59:01Z",
+    "latest_date": "2026-10-01T10:55:02Z"
   },
   {
-    "source_id": "twitter-thestudyofwar",
-    "source_name": "Institute for the Study of War",
-    "count": 63,
-    "earliest_date": "2026-09-14T02:08:11Z",
-    "latest_date": "2026-10-01T02:39:08Z"
-  },
-  {
-    "source_id": "twitter-taiwan-news-en",
-    "source_name": "Taiwan News",
-    "count": 50,
-    "earliest_date": "2026-09-14T02:40:02Z",
-    "latest_date": "2026-10-01T04:30:51.000Z"
-  },
-  {
-    "source_id": "telegram-geopolitics-prime",
-    "source_name": "Geopolitics Prime (@geopolitics_prime)",
-    "count": 104,
-    "earliest_date": "2026-09-14T03:24:30+00:00",
-    "latest_date": "2026-10-31T01:33:51Z"
-  },
-  {
-    "source_id": "telegram-generalstaffzsu",
-    "source_name": "General Staff of the Armed Forces of Ukraine (@GeneralStaffZSU)",
-    "count": 29,
-    "earliest_date": "2026-09-14T03:39:08+00:00",
-    "latest_date": "2026-09-30T11:40:01+00:00"
+    "source_id": "telegram-ourwarstoday",
+    "source_name": "Our Wars, Today (@ourwarstoday)",
+    "count": 4,
+    "earliest_date": "2026-09-21T02:59:44Z",
+    "latest_date": "2026-09-24T14:27:21Z"
   },
   {
     "source_id": "telegram-middle-east-spectator",
     "source_name": "Middle East Spectator (@Middle_East_Spectator)",
-    "count": 57,
-    "earliest_date": "2026-09-14T02:47:04+00:00",
+    "count": 32,
+    "earliest_date": "2026-09-21T02:21:46Z",
     "latest_date": "2026-11-17T21:42:19Z"
   },
   {
-    "source_id": "twitter-foxnews",
-    "source_name": "Fox News (@FoxNews)",
-    "count": 49,
-    "earliest_date": "2026-09-14T02:07:58Z",
-    "latest_date": "2026-10-30T23:20:52Z"
+    "source_id": "telegram-generalstaffzsu",
+    "source_name": "General Staff of the Armed Forces of Ukraine (@GeneralStaffZSU)",
+    "count": 16,
+    "earliest_date": "2026-09-21T03:20:42Z",
+    "latest_date": "2026-09-30T11:40:01+00:00"
   },
   {
-    "source_id": "twitter-middle-east-eye",
-    "source_name": "Middle East Eye (@MiddleEastEye)",
-    "count": 125,
-    "earliest_date": "2026-09-14T02:00:02Z",
-    "latest_date": "2026-11-06T19:39:00Z"
-  },
-  {
-    "source_id": "twitter-scmpnews",
-    "source_name": "Scmpnews (@Scmpnews)",
-    "count": 77,
-    "earliest_date": "2026-09-14T02:38:26Z",
-    "latest_date": "2026-10-31T01:04:00Z"
-  },
-  {
-    "source_id": "twitter-sim-nasr",
-    "source_name": "Sim Nasr (@SimNasr)",
-    "count": 54,
-    "earliest_date": "2026-09-14T08:51:29Z",
-    "latest_date": "2026-10-01T11:28:00Z"
+    "source_id": "telegram-geopolitics-prime",
+    "source_name": "Geopolitics Prime (@geopolitics_prime)",
+    "count": 67,
+    "earliest_date": "2026-09-21T02:25:11Z",
+    "latest_date": "2026-10-31T01:33:51Z"
   },
   {
     "source_id": "name:Clash Report (@ClashReport)",
     "source_name": "Clash Report (@ClashReport)",
-    "count": 138,
-    "earliest_date": "2026-09-14T08:04:47Z",
+    "count": 79,
+    "earliest_date": "2026-09-21T02:14:47Z",
     "latest_date": "2026-11-21T20:15:00Z"
+  },
+  {
+    "source_id": "twitter-defence-aust",
+    "source_name": "Australian Defence (@DefenceAust)",
+    "count": 13,
+    "earliest_date": "2026-09-21T09:00:00Z",
+    "latest_date": "2026-10-30T22:00:00Z"
+  },
+  {
+    "source_id": "twitter-cnn",
+    "source_name": "CNN (@CNN)",
+    "count": 19,
+    "earliest_date": "2026-09-21T09:00:17Z",
+    "latest_date": "2026-11-16T23:07:40Z"
   },
   {
     "source_id": "telegram-bellumacanews",
     "source_name": "Bellum Acta (@BellumActaNews)",
-    "count": 61,
-    "earliest_date": "2026-09-13T20:20:59Z",
+    "count": 45,
+    "earliest_date": "2026-09-21T02:46:54Z",
     "latest_date": "2026-11-17T21:40:00Z"
-  },
-  {
-    "source_id": "telegram-qudsnen",
-    "source_name": "Quds News Network (@QudsNen)",
-    "count": 134,
-    "earliest_date": "2026-09-14T07:51:44Z",
-    "latest_date": "2026-12-19T18:00:11Z"
-  },
-  {
-    "source_id": "telegram-serhii-flash",
-    "source_name": "Serhii FLASH — Technologies (@serhii_flash)",
-    "count": 12,
-    "earliest_date": "2026-09-14T07:48:32Z",
-    "latest_date": "2026-10-01T10:54:11Z"
-  },
-  {
-    "source_id": "twitter-coastguard-ph",
-    "source_name": "Philippine Coast Guard (@CoastGuardPH)",
-    "count": 9,
-    "earliest_date": "2026-09-14T09:04:02.000Z",
-    "latest_date": "2026-09-30T04:21:20Z"
   },
   {
     "source_id": "telegram-insiderpaper",
     "source_name": "Insider Paper (@insiderpaper)",
-    "count": 54,
-    "earliest_date": "2026-09-14T07:45:32Z",
+    "count": 32,
+    "earliest_date": "2026-09-21T08:37:51Z",
     "latest_date": "2026-10-30T23:07:04Z"
   },
   {
     "source_id": "telegram-intelslava",
     "source_name": "Intel Slava Z (@intelslava)",
-    "count": 91,
-    "earliest_date": "2026-09-14T08:06:21Z",
+    "count": 51,
+    "earliest_date": "2026-09-21T07:43:12Z",
     "latest_date": "2026-11-12T20:48:00Z"
-  },
-  {
-    "source_id": "twitter-clash-report",
-    "source_name": "Clash Report (@ClashReport)",
-    "count": 25,
-    "earliest_date": "2026-09-14T09:30:56Z",
-    "latest_date": "2026-10-01T12:35:01Z"
-  },
-  {
-    "source_id": "twitter-bbc-world",
-    "source_name": "BBC World News (@BBCWorld)",
-    "count": 78,
-    "earliest_date": "2026-09-14T09:00:24Z",
-    "latest_date": "2026-11-26T22:44:51Z"
-  },
-  {
-    "source_id": "name:General Staff of the Armed Forces of Ukraine",
-    "source_name": "General Staff of the Armed Forces of Ukraine",
-    "count": 3,
-    "earliest_date": "2026-09-14T09:16:01Z",
-    "latest_date": "2026-10-01T10:55:01Z"
-  },
-  {
-    "source_id": "name:DD Geopolitics",
-    "source_name": "DD Geopolitics",
-    "count": 23,
-    "earliest_date": "2026-09-13T20:58:18Z",
-    "latest_date": "2026-09-27T22:42:12Z"
-  },
-  {
-    "source_id": "telegram-warmonitors",
-    "source_name": "War Monitor (@warmonitors)",
-    "count": 32,
-    "earliest_date": "2026-09-14T14:14:26Z",
-    "latest_date": "2026-11-06T14:02:00Z"
-  },
-  {
-    "source_id": "telegram-rnintel",
-    "source_name": "Rerum Novarum Intel (@rnintel)",
-    "count": 79,
-    "earliest_date": "2026-09-14T15:42:08Z",
-    "latest_date": "2026-11-17T21:51:00Z"
-  },
-  {
-    "source_id": "webpage-isw-ukraine-interactive-map",
-    "source_name": "ISW Ukraine Interactive Territorial Control Map",
-    "count": 9,
-    "earliest_date": "2026-09-14T15:06:33Z",
-    "latest_date": "2026-09-28T21:19:28Z"
-  },
-  {
-    "source_id": "name:Intel Slava Z",
-    "source_name": "Intel Slava Z",
-    "count": 26,
-    "earliest_date": "2026-09-14T14:27:49Z",
-    "latest_date": "2026-09-29T03:03:40Z"
-  },
-  {
-    "source_id": "name:Geopolitics Prime",
-    "source_name": "Geopolitics Prime",
-    "count": 35,
-    "earliest_date": "2026-09-14T14:26:25Z",
-    "latest_date": "2026-10-01T12:33:03Z"
-  },
-  {
-    "source_id": "name:Insider Paper",
-    "source_name": "Insider Paper",
-    "count": 22,
-    "earliest_date": "2026-09-14T14:17:49Z",
-    "latest_date": "2026-09-24T14:11:52Z"
-  },
-  {
-    "source_id": "twitter-cnni",
-    "source_name": "CNN International",
-    "count": 23,
-    "earliest_date": "2026-09-14T15:50:16Z",
-    "latest_date": "2026-11-16T22:59:28.075Z"
-  },
-  {
-    "source_id": "name:ABC News",
-    "source_name": "ABC News",
-    "count": 34,
-    "earliest_date": "2026-09-14T15:21:26Z",
-    "latest_date": "2026-09-28T23:01:10Z"
-  },
-  {
-    "source_id": "name:AP News",
-    "source_name": "AP News",
-    "count": 13,
-    "earliest_date": "2026-09-14T15:23:08Z",
-    "latest_date": "2026-09-30T23:02:31Z"
   },
   {
     "source_id": "twitter-wartranslated",
     "source_name": "War Translated (@wartranslated)",
-    "count": 79,
-    "earliest_date": "2026-09-14T14:16:31Z",
+    "count": 42,
+    "earliest_date": "2026-09-21T09:29:50Z",
     "latest_date": "2026-12-15T10:38:00Z"
   },
   {
-    "source_id": "name:ChineseEmbInUs",
-    "source_name": "ChineseEmbInUs",
-    "count": 1,
-    "earliest_date": "2026-09-14T14:26:34Z",
-    "latest_date": "2026-09-14T14:26:34Z"
-  },
-  {
-    "source_id": "name:BBC Breaking News",
-    "source_name": "BBC Breaking News",
-    "count": 2,
-    "earliest_date": "2026-09-14T14:46:32Z",
-    "latest_date": "2026-09-20T17:12:18.000Z"
-  },
-  {
-    "source_id": "name:BBC World News",
-    "source_name": "BBC World News",
-    "count": 27,
-    "earliest_date": "2026-09-14T15:03:22Z",
-    "latest_date": "2026-10-30T23:18:22Z"
-  },
-  {
-    "source_id": "telegram-clashreport",
-    "source_name": "Clash Report (@ClashReport)",
-    "count": 10,
-    "earliest_date": "2026-09-14T14:14:51Z",
-    "latest_date": "2026-09-29T17:13:48+00:00"
-  },
-  {
-    "source_id": "telegram-ddgeopolitics",
-    "source_name": "DD Geopolitics (@DDGeopolitics)",
-    "count": 82,
-    "earliest_date": "2026-09-14T14:15:15Z",
-    "latest_date": "2026-11-12T20:55:00Z"
-  },
-  {
-    "source_id": "twitter-csis-korea-chair",
-    "source_name": "CSIS Korea Chair (@CSISKoreaChair)",
-    "count": 13,
-    "earliest_date": "2026-09-14T20:57:22Z",
-    "latest_date": "2026-09-30T17:50:30.000Z"
-  },
-  {
-    "source_id": "twitter-thewarzonewire",
-    "source_name": "Thewarzonewire (@Thewarzonewire)",
-    "count": 57,
-    "earliest_date": "2026-09-14T19:54:25Z",
-    "latest_date": "2026-11-09T22:35:14Z"
-  },
-  {
-    "source_id": "twitter-tradewindsnews",
-    "source_name": "Tradewindsnews (@Tradewindsnews)",
-    "count": 7,
-    "earliest_date": "2026-09-14T21:21:02Z",
-    "latest_date": "2026-09-30T17:40:18Z"
-  },
-  {
-    "source_id": "twitter-ian-bremmer",
-    "source_name": "ianbremmer (@ianbremmer)",
-    "count": 13,
-    "earliest_date": "2026-09-14T21:17:00Z",
-    "latest_date": "2026-09-30T18:46:03Z"
-  },
-  {
-    "source_id": "twitter-gcaptain",
-    "source_name": "Gcaptain (@Gcaptain)",
-    "count": 17,
-    "earliest_date": "2026-09-14T20:30:52Z",
-    "latest_date": "2026-10-01T10:36:31.000Z"
-  },
-  {
-    "source_id": "twitter-ianellisjones",
-    "source_name": "Ianellisjones (@Ianellisjones)",
-    "count": 10,
-    "earliest_date": "2026-09-14T20:12:50Z",
-    "latest_date": "2026-09-30T22:22:16Z"
-  },
-  {
-    "source_id": "name:South China Morning Post (@Scmpnews)",
-    "source_name": "South China Morning Post (@Scmpnews)",
-    "count": 3,
-    "earliest_date": "2026-09-14T20:24:05Z",
-    "latest_date": "2026-09-27T23:05:02.000Z"
-  },
-  {
-    "source_id": "twitter-warshipcam",
-    "source_name": "Warshipcam (@Warshipcam)",
-    "count": 72,
-    "earliest_date": "2026-09-14T19:43:57.000Z",
-    "latest_date": "2026-10-31T00:42:50Z"
-  },
-  {
-    "source_id": "twitter-us-treasury",
-    "source_name": "US Treasury (@USTreasury)",
-    "count": 8,
-    "earliest_date": "2026-09-14T19:55:59.000Z",
-    "latest_date": "2026-09-30T22:46:29.000Z"
-  },
-  {
-    "source_id": "telegram-ourwarstoday",
-    "source_name": "Our Wars, Today (@ourwarstoday)",
-    "count": 12,
-    "earliest_date": "2026-09-14T15:48:22+00:00",
-    "latest_date": "2026-09-24T14:27:21Z"
-  },
-  {
-    "source_id": "twitter-osinttechnical",
-    "source_name": "OSINT Technical",
-    "count": 38,
-    "earliest_date": "2026-09-14T23:35:35Z",
-    "latest_date": "2026-10-30T17:27:41Z"
-  },
-  {
-    "source_id": "twitter-us-pacific-fleet",
-    "source_name": "US Pacific Fleet (@USPacificFleet)",
-    "count": 13,
-    "earliest_date": "2026-09-14T23:39:48Z",
-    "latest_date": "2026-09-30T23:05:19Z"
-  },
-  {
-    "source_id": "twitter-abc",
-    "source_name": "ABC News (@ABC)",
-    "count": 69,
-    "earliest_date": "2026-09-14T20:47:01Z",
-    "latest_date": "2026-11-02T22:06:02Z"
-  },
-  {
-    "source_id": "name:Critical Threats Project",
-    "source_name": "Critical Threats Project",
-    "count": 3,
-    "earliest_date": "2026-09-14T23:08:51Z",
-    "latest_date": "2026-09-23T17:18:54.000Z"
-  },
-  {
-    "source_id": "name:Australian Defence",
-    "source_name": "Australian Defence",
-    "count": 1,
-    "earliest_date": "2026-09-14T23:00:00Z",
-    "latest_date": "2026-09-14T23:00:00Z"
-  },
-  {
-    "source_id": "twitter-tanker-trackers",
-    "source_name": "TankerTrackers (@TankerTrackers)",
-    "count": 14,
-    "earliest_date": "2026-09-15T00:00:02Z",
-    "latest_date": "2026-09-29T17:55:25Z"
-  },
-  {
-    "source_id": "twitter-southkoreapro",
-    "source_name": "Southkoreapro (@Southkoreapro)",
-    "count": 19,
-    "earliest_date": "2026-09-14T23:33:09Z",
-    "latest_date": "2026-10-01T03:08:14.000Z"
-  },
-  {
-    "source_id": "telegram-wagner-group-pmcr",
-    "source_name": "Wagner Z Group (@wagner_group_pmcr)",
-    "count": 29,
-    "earliest_date": "2026-09-14T20:51:30Z",
-    "latest_date": "2026-10-01T10:55:02Z"
-  },
-  {
-    "source_id": "twitter-hawkeye360",
-    "source_name": "HawkEye 360 (@HawkEye360)",
-    "count": 2,
-    "earliest_date": "2026-09-15T06:00:34Z",
-    "latest_date": "2026-09-16T10:30:20Z"
-  },
-  {
-    "source_id": "telegram-afustratcom",
-    "source_name": "AFU Strategic Communications (@AFUStratCom)",
-    "count": 4,
-    "earliest_date": "2026-09-15T05:34:44Z",
-    "latest_date": "2026-09-23T12:05:00+00:00"
-  },
-  {
-    "source_id": "name:Scmpnews",
-    "source_name": "Scmpnews",
-    "count": 8,
-    "earliest_date": "2026-09-15T06:09:10Z",
-    "latest_date": "2026-09-27T20:57:30Z"
-  },
-  {
-    "source_id": "name:Japan Joint Staff",
-    "source_name": "Japan Joint Staff",
-    "count": 1,
-    "earliest_date": "2026-09-15T05:37:46Z",
-    "latest_date": "2026-09-15T05:37:46Z"
-  },
-  {
-    "source_id": "twitter-inside-nk",
-    "source_name": "inside_nk (@inside_nk)",
-    "count": 17,
-    "earliest_date": "2026-09-15T12:18:17Z",
-    "latest_date": "2026-09-30T10:55:37Z"
-  },
-  {
-    "source_id": "twitter-elint-news",
-    "source_name": "ELINT News (@ELINTNews)",
-    "count": 12,
-    "earliest_date": "2026-09-15T13:00:50Z",
-    "latest_date": "2026-09-30T10:05:54Z"
-  },
-  {
-    "source_id": "twitter-us-navy",
-    "source_name": "US Navy (@USNavy)",
-    "count": 18,
-    "earliest_date": "2026-09-15T12:00:21.000Z",
-    "latest_date": "2026-09-30T21:34:51Z"
-  },
-  {
-    "source_id": "twitter-minhdr18",
-    "source_name": "Minhdr18 OSINT (@Minhdr18)",
-    "count": 17,
-    "earliest_date": "2026-09-15T12:10:41Z",
-    "latest_date": "2026-09-30T11:14:47Z"
-  },
-  {
-    "source_id": "telegram-diukraine",
-    "source_name": "Defence Intelligence of Ukraine – GUR MO (@DIUkraine)",
-    "count": 8,
-    "earliest_date": "2026-09-15T11:59:01Z",
-    "latest_date": "2026-09-27T14:34:47Z"
-  },
-  {
-    "source_id": "twitter-cnnbrk",
-    "source_name": "cnnbrk (@cnnbrk)",
-    "count": 13,
-    "earliest_date": "2026-09-15T16:41:50Z",
-    "latest_date": "2026-10-31T01:30:17Z"
-  },
-  {
-    "source_id": "twitter-cepa",
-    "source_name": "cepa (@cepa)",
-    "count": 16,
-    "earliest_date": "2026-09-15T16:23:00Z",
-    "latest_date": "2026-09-30T18:30:07Z"
-  },
-  {
-    "source_id": "name:CNN",
-    "source_name": "CNN",
-    "count": 2,
-    "earliest_date": "2026-09-15T16:41:37Z",
-    "latest_date": "2026-09-15T17:11:39Z"
-  },
-  {
-    "source_id": "twitter-c4ads",
-    "source_name": "C4ADS (@C4ADS)",
-    "count": 7,
-    "earliest_date": "2026-09-15T17:00:08Z",
-    "latest_date": "2026-09-30T18:16:20Z"
-  },
-  {
-    "source_id": "telegram-voyna18",
-    "source_name": "WarLife 18+ (@Voyna18)",
-    "count": 12,
-    "earliest_date": "2026-09-15T17:57:36Z",
-    "latest_date": "2026-09-30T18:07:39Z"
-  },
-  {
-    "source_id": "name:Rerum Novarum Intel",
-    "source_name": "Rerum Novarum Intel",
-    "count": 22,
-    "earliest_date": "2026-09-15T16:15:04Z",
-    "latest_date": "2026-09-29T11:02:36Z"
-  },
-  {
-    "source_id": "name:Quds News Network",
-    "source_name": "Quds News Network",
-    "count": 46,
-    "earliest_date": "2026-09-15T15:59:00Z",
-    "latest_date": "2026-09-29T10:44:26Z"
-  },
-  {
-    "source_id": "name:Middle East Spectator",
-    "source_name": "Middle East Spectator",
-    "count": 28,
-    "earliest_date": "2026-09-15T16:20:01Z",
-    "latest_date": "2026-09-29T12:13:29Z"
-  },
-  {
-    "source_id": "name:Xinhua News",
-    "source_name": "Xinhua News",
-    "count": 3,
-    "earliest_date": "2026-09-15T12:53:17Z",
-    "latest_date": "2026-09-22T22:08:55Z"
-  },
-  {
-    "source_id": "name:War Translated",
-    "source_name": "War Translated",
-    "count": 4,
-    "earliest_date": "2026-09-15T12:26:50Z",
-    "latest_date": "2026-09-26T17:20:45Z"
-  },
-  {
-    "source_id": "name:ELINT News",
-    "source_name": "ELINT News",
-    "count": 3,
-    "earliest_date": "2026-09-15T20:24:36Z",
-    "latest_date": "2026-09-19T22:06:12.000Z"
-  },
-  {
-    "source_id": "name:Fox News",
-    "source_name": "Fox News",
-    "count": 2,
-    "earliest_date": "2026-09-15T21:06:34Z",
-    "latest_date": "2026-09-22T17:53:37Z"
-  },
-  {
-    "source_id": "name:CSIS Korea Chair",
-    "source_name": "CSIS Korea Chair",
-    "count": 1,
-    "earliest_date": "2026-09-15T20:38:17Z",
-    "latest_date": "2026-09-15T20:38:17Z"
+    "source_id": "twitter-bbc-world",
+    "source_name": "BBC World News (@BBCWorld)",
+    "count": 49,
+    "earliest_date": "2026-09-21T07:53:36.000Z",
+    "latest_date": "2026-11-26T22:44:51Z"
   },
   {
     "source_id": "twitter-ap",
     "source_name": "AP News (@AP)",
-    "count": 30,
-    "earliest_date": "2026-09-15T16:43:32Z",
-    "latest_date": "2026-12-06T20:57:00Z"
-  },
-  {
-    "source_id": "twitter-defence-aust",
-    "source_name": "Australian Defence (@DefenceAust)",
     "count": 19,
-    "earliest_date": "2026-09-15T23:00:00Z",
-    "latest_date": "2026-10-30T22:00:00Z"
+    "earliest_date": "2026-09-21T08:36:49.000Z",
+    "latest_date": "2026-12-06T20:57:00Z"
   },
   {
     "source_id": "twitter-bbc-breaking",
     "source_name": "BBC Breaking News (@BBCBreaking)",
-    "count": 16,
-    "earliest_date": "2026-09-16T09:57:31Z",
+    "count": 11,
+    "earliest_date": "2026-09-21T08:50:21.000Z",
     "latest_date": "2026-10-01T11:17:00Z"
   },
   {
-    "source_id": "twitter-japan-joint-staff",
-    "source_name": "Japan Joint Staff (@JapanJointStaff)",
-    "count": 10,
-    "earliest_date": "2026-09-16T09:36:00.000Z",
-    "latest_date": "2026-09-29T12:14:29Z"
+    "source_id": "telegram-ddgeopolitics",
+    "source_name": "DD Geopolitics (@DDGeopolitics)",
+    "count": 46,
+    "earliest_date": "2026-09-21T03:40:40Z",
+    "latest_date": "2026-11-12T20:55:00Z"
   },
   {
-    "source_id": "twitter-imo-hq",
-    "source_name": "IMO HQ (@IMOHQ)",
-    "count": 3,
-    "earliest_date": "2026-09-16T09:00:39.000Z",
-    "latest_date": "2026-09-29T17:18:19Z"
+    "source_id": "twitter-inside-nk",
+    "source_name": "inside_nk (@inside_nk)",
+    "count": 8,
+    "earliest_date": "2026-09-21T08:08:19Z",
+    "latest_date": "2026-09-30T10:55:37Z"
   },
   {
-    "source_id": "twitter-nato-marcom",
-    "source_name": "NATO Maritime Command (@NATO_MARCOM)",
+    "source_id": "twitter-middle-east-eye",
+    "source_name": "Middle East Eye (@MiddleEastEye)",
+    "count": 69,
+    "earliest_date": "2026-09-21T09:24:37Z",
+    "latest_date": "2026-11-06T19:39:00Z"
+  },
+  {
+    "source_id": "twitter-gcaptain",
+    "source_name": "Gcaptain (@Gcaptain)",
     "count": 5,
-    "earliest_date": "2026-09-16T14:53:08Z",
-    "latest_date": "2026-09-29T18:00:00.000Z"
-  },
-  {
-    "source_id": "twitter-nasa",
-    "source_name": "Nasa (@Nasa)",
-    "count": 9,
-    "earliest_date": "2026-09-16T14:41:17Z",
-    "latest_date": "2026-09-30T22:00:25Z"
+    "earliest_date": "2026-09-21T08:40:59Z",
+    "latest_date": "2026-10-01T10:36:31.000Z"
   },
   {
     "source_id": "twitter-mylordbebo",
     "source_name": "My Lord Bebo (@MyLordBebo)",
-    "count": 15,
-    "earliest_date": "2026-09-16T14:59:50Z",
+    "count": 7,
+    "earliest_date": "2026-09-21T09:08:07.000Z",
     "latest_date": "2026-10-31T16:18:00Z"
   },
   {
-    "source_id": "twitter-vantortech",
-    "source_name": "vantortech (@vantortech)",
-    "count": 3,
-    "earliest_date": "2026-09-16T14:33:15Z",
-    "latest_date": "2026-09-28T17:40:59Z"
+    "source_id": "twitter-sim-nasr",
+    "source_name": "Sim Nasr (@SimNasr)",
+    "count": 27,
+    "earliest_date": "2026-09-21T08:35:39.000Z",
+    "latest_date": "2026-10-01T11:28:00Z"
   },
   {
-    "source_id": "twitter-africafactszone",
-    "source_name": "Africafactszone (@Africafactszone)",
-    "count": 5,
-    "earliest_date": "2026-09-16T14:47:21.000Z",
-    "latest_date": "2026-09-25T14:08:39Z"
-  },
-  {
-    "source_id": "name:cepa",
-    "source_name": "cepa",
-    "count": 2,
-    "earliest_date": "2026-09-16T19:34:00.000Z",
-    "latest_date": "2026-09-16T20:12:37.000Z"
-  },
-  {
-    "source_id": "name:Taiwan News",
-    "source_name": "Taiwan News",
-    "count": 2,
-    "earliest_date": "2026-09-17T06:46:35Z",
-    "latest_date": "2026-09-17T06:57:20Z"
-  },
-  {
-    "source_id": "name:Sim Nasr",
-    "source_name": "Sim Nasr",
-    "count": 2,
-    "earliest_date": "2026-09-17T06:42:35Z",
-    "latest_date": "2026-09-19T16:46:22.000Z"
-  },
-  {
-    "source_id": "name:seawatch_intl",
-    "source_name": "seawatch_intl",
-    "count": 1,
-    "earliest_date": "2026-09-17T05:30:03Z",
-    "latest_date": "2026-09-17T05:30:03Z"
-  },
-  {
-    "source_id": "name:Defence Intelligence of Ukraine – GUR MO",
-    "source_name": "Defence Intelligence of Ukraine – GUR MO",
-    "count": 2,
-    "earliest_date": "2026-09-17T11:56:21Z",
-    "latest_date": "2026-10-01T10:42:31Z"
-  },
-  {
-    "source_id": "name:Warshipcam",
-    "source_name": "Warshipcam",
-    "count": 4,
-    "earliest_date": "2026-09-17T16:29:22.000Z",
-    "latest_date": "2026-09-22T23:12:03Z"
-  },
-  {
-    "source_id": "twitter-chinese-emb-in-us",
-    "source_name": "ChineseEmbInUs (@ChineseEmbInUs)",
-    "count": 10,
-    "earliest_date": "2026-09-17T16:08:39.000Z",
-    "latest_date": "2026-09-27T15:00:17Z"
-  },
-  {
-    "source_id": "twitter-esri",
-    "source_name": "Esri (@Esri)",
-    "count": 2,
-    "earliest_date": "2026-09-17T20:34:10Z",
-    "latest_date": "2026-09-24T12:52:26.000Z"
-  },
-  {
-    "source_id": "name:Clash Report",
-    "source_name": "Clash Report",
-    "count": 23,
-    "earliest_date": "2026-09-18T12:10:11Z",
-    "latest_date": "2026-10-30T17:05:46Z"
-  },
-  {
-    "source_id": "twitter-us-fleet-forces",
-    "source_name": "US Fleet Forces (@USFleetForces)",
-    "count": 6,
-    "earliest_date": "2026-09-18T18:00:38Z",
-    "latest_date": "2026-09-29T17:13:32.000Z"
+    "source_id": "name:Quds News Network",
+    "source_name": "Quds News Network",
+    "count": 29,
+    "earliest_date": "2026-09-21T07:42:49Z",
+    "latest_date": "2026-09-29T10:44:26Z"
   },
   {
     "source_id": "name:UNITED24 Media",
     "source_name": "UNITED24 Media",
-    "count": 10,
-    "earliest_date": "2026-09-18T17:23:01Z",
+    "count": 8,
+    "earliest_date": "2026-09-21T08:33:01Z",
     "latest_date": "2026-09-25T19:29:00Z"
   },
   {
-    "source_id": "name:Serhii FLASH — Technologies",
-    "source_name": "Serhii FLASH — Technologies",
-    "count": 3,
-    "earliest_date": "2026-09-18T18:20:38Z",
-    "latest_date": "2026-09-25T19:31:22Z"
-  },
-  {
-    "source_id": "name:BellumActaNews",
-    "source_name": "BellumActaNews",
-    "count": 1,
-    "earliest_date": "2026-09-18T17:15:09Z",
-    "latest_date": "2026-09-18T17:15:09Z"
-  },
-  {
-    "source_id": "name:ClashReport",
-    "source_name": "ClashReport",
-    "count": 1,
-    "earliest_date": "2026-09-18T17:11:03Z",
-    "latest_date": "2026-09-18T17:11:03Z"
-  },
-  {
-    "source_id": "name:DDGeopolitics",
-    "source_name": "DDGeopolitics",
-    "count": 1,
-    "earliest_date": "2026-09-18T16:58:37Z",
-    "latest_date": "2026-09-18T16:58:37Z"
-  },
-  {
-    "source_id": "name:Middle East Eye",
-    "source_name": "Middle East Eye",
-    "count": 23,
-    "earliest_date": "2026-09-18T20:41:00Z",
-    "latest_date": "2026-09-29T03:05:14Z"
-  },
-  {
-    "source_id": "name:CNN International",
-    "source_name": "CNN International",
-    "count": 2,
-    "earliest_date": "2026-09-19T07:04:05Z",
-    "latest_date": "2026-09-20T20:58:05Z"
-  },
-  {
-    "source_id": "name:My Lord Bebo",
-    "source_name": "My Lord Bebo",
-    "count": 3,
-    "earliest_date": "2026-09-19T07:10:12Z",
-    "latest_date": "2026-09-20T21:50:46Z"
-  },
-  {
-    "source_id": "name:OSINT Technical",
-    "source_name": "OSINT Technical",
-    "count": 6,
-    "earliest_date": "2026-09-19T16:18:55.000Z",
-    "latest_date": "2026-09-30T18:48:21.000Z"
-  },
-  {
-    "source_id": "name:inside_nk",
-    "source_name": "inside_nk",
-    "count": 4,
-    "earliest_date": "2026-09-19T19:00:40Z",
-    "latest_date": "2026-09-24T13:36:03Z"
-  },
-  {
-    "source_id": "twitter-mondefense",
-    "source_name": "Mondefense (@Mondefense)",
-    "count": 4,
-    "earliest_date": "2026-09-20T04:01:00Z",
-    "latest_date": "2026-11-24T01:02:35Z"
-  },
-  {
-    "source_id": "name:CNN Breaking News",
-    "source_name": "CNN Breaking News",
-    "count": 2,
-    "earliest_date": "2026-09-20T20:44:45Z",
-    "latest_date": "2026-09-20T21:26:02Z"
+    "source_id": "name:ABC News",
+    "source_name": "ABC News",
+    "count": 19,
+    "earliest_date": "2026-09-21T09:18:22Z",
+    "latest_date": "2026-09-28T23:01:10Z"
   },
   {
     "source_id": "name:BBG Originals",
@@ -798,11 +231,165 @@
     "latest_date": "2026-09-26T03:44:23Z"
   },
   {
+    "source_id": "name:BBC World News",
+    "source_name": "BBC World News",
+    "count": 13,
+    "earliest_date": "2026-09-21T14:29:09Z",
+    "latest_date": "2026-10-30T23:18:22Z"
+  },
+  {
+    "source_id": "twitter-foxnews",
+    "source_name": "Fox News (@FoxNews)",
+    "count": 26,
+    "earliest_date": "2026-09-21T16:10:18.000Z",
+    "latest_date": "2026-10-30T23:20:52Z"
+  },
+  {
+    "source_id": "twitter-africafactszone",
+    "source_name": "Africafactszone",
+    "count": 4,
+    "earliest_date": "2026-09-21T16:00:01.000Z",
+    "latest_date": "2026-09-25T14:08:39Z"
+  },
+  {
+    "source_id": "twitter-abc",
+    "source_name": "ABC News",
+    "count": 37,
+    "earliest_date": "2026-09-21T14:43:56.000Z",
+    "latest_date": "2026-11-02T22:06:02Z"
+  },
+  {
+    "source_id": "twitter-us-treasury",
+    "source_name": "US Treasury (@USTreasury)",
+    "count": 5,
+    "earliest_date": "2026-09-21T14:50:36Z",
+    "latest_date": "2026-09-30T22:46:29.000Z"
+  },
+  {
+    "source_id": "twitter-thewarzonewire",
+    "source_name": "Thewarzonewire (@Thewarzonewire)",
+    "count": 32,
+    "earliest_date": "2026-09-21T15:11:39Z",
+    "latest_date": "2026-11-09T22:35:14Z"
+  },
+  {
+    "source_id": "twitter-chinese-emb-in-us",
+    "source_name": "ChineseEmbInUs (@ChineseEmbInUs)",
+    "count": 8,
+    "earliest_date": "2026-09-21T14:35:57Z",
+    "latest_date": "2026-09-27T15:00:17Z"
+  },
+  {
+    "source_id": "telegram-voyna18",
+    "source_name": "WarLife 18+ (@Voyna18)",
+    "count": 6,
+    "earliest_date": "2026-09-21T14:27:51Z",
+    "latest_date": "2026-09-30T18:07:39Z"
+  },
+  {
+    "source_id": "telegram-warmonitors",
+    "source_name": "War Monitor (@warmonitors)",
+    "count": 20,
+    "earliest_date": "2026-09-21T14:49:27Z",
+    "latest_date": "2026-11-06T14:02:00Z"
+  },
+  {
+    "source_id": "twitter-nato-marcom",
+    "source_name": "NATO Maritime Command (@NATO_MARCOM)",
+    "count": 3,
+    "earliest_date": "2026-09-21T15:00:09.000Z",
+    "latest_date": "2026-09-29T18:00:00.000Z"
+  },
+  {
     "source_id": "name:NASA (@Nasa)",
     "source_name": "NASA (@Nasa)",
     "count": 1,
     "earliest_date": "2026-09-21T15:12:27.000Z",
     "latest_date": "2026-09-21T15:12:27.000Z"
+  },
+  {
+    "source_id": "telegram-qudsnen",
+    "source_name": "Quds News Network (@QudsNen)",
+    "count": 77,
+    "earliest_date": "2026-09-21T14:16:32Z",
+    "latest_date": "2026-12-19T18:00:11Z"
+  },
+  {
+    "source_id": "twitter-nasa",
+    "source_name": "Nasa (@Nasa)",
+    "count": 6,
+    "earliest_date": "2026-09-21T21:24:49Z",
+    "latest_date": "2026-09-30T22:00:25Z"
+  },
+  {
+    "source_id": "twitter-us-pacific-fleet",
+    "source_name": "US Pacific Fleet (@USPacificFleet)",
+    "count": 6,
+    "earliest_date": "2026-09-21T21:25:08.000Z",
+    "latest_date": "2026-09-30T23:05:19Z"
+  },
+  {
+    "source_id": "name:Insider Paper",
+    "source_name": "Insider Paper",
+    "count": 10,
+    "earliest_date": "2026-09-21T21:35:20Z",
+    "latest_date": "2026-09-24T14:11:52Z"
+  },
+  {
+    "source_id": "name:Intel Slava Z",
+    "source_name": "Intel Slava Z",
+    "count": 14,
+    "earliest_date": "2026-09-21T14:18:39Z",
+    "latest_date": "2026-09-29T03:03:40Z"
+  },
+  {
+    "source_id": "twitter-cepa",
+    "source_name": "cepa (@cepa)",
+    "count": 8,
+    "earliest_date": "2026-09-21T21:05:12Z",
+    "latest_date": "2026-09-30T18:30:07Z"
+  },
+  {
+    "source_id": "name:Geopolitics Prime",
+    "source_name": "Geopolitics Prime",
+    "count": 21,
+    "earliest_date": "2026-09-21T20:05:25Z",
+    "latest_date": "2026-10-01T12:33:03Z"
+  },
+  {
+    "source_id": "name:Clash Report",
+    "source_name": "Clash Report",
+    "count": 16,
+    "earliest_date": "2026-09-21T19:54:29Z",
+    "latest_date": "2026-10-30T17:05:46Z"
+  },
+  {
+    "source_id": "name:DD Geopolitics",
+    "source_name": "DD Geopolitics",
+    "count": 13,
+    "earliest_date": "2026-09-21T14:37:14Z",
+    "latest_date": "2026-09-27T22:42:12Z"
+  },
+  {
+    "source_id": "twitter-warshipcam",
+    "source_name": "Warshipcam (@Warshipcam)",
+    "count": 43,
+    "earliest_date": "2026-09-21T23:27:35.000Z",
+    "latest_date": "2026-10-31T00:42:50Z"
+  },
+  {
+    "source_id": "twitter-elint-news",
+    "source_name": "ELINT News (@ELINTNews)",
+    "count": 5,
+    "earliest_date": "2026-09-22T00:12:21Z",
+    "latest_date": "2026-09-30T10:05:54Z"
+  },
+  {
+    "source_id": "twitter-southkoreapro",
+    "source_name": "Southkoreapro (@Southkoreapro)",
+    "count": 12,
+    "earliest_date": "2026-09-21T23:11:38.000Z",
+    "latest_date": "2026-10-01T03:08:14.000Z"
   },
   {
     "source_id": "twitter-us-forces-japan",
@@ -812,11 +399,60 @@
     "latest_date": "2026-09-29T04:29:26.000Z"
   },
   {
+    "source_id": "twitter-criticalthreats",
+    "source_name": "Critical Threats Project (@criticalthreats)",
+    "count": 11,
+    "earliest_date": "2026-09-22T00:10:01Z",
+    "latest_date": "2026-09-30T22:43:22Z"
+  },
+  {
+    "source_id": "name:Middle East Spectator",
+    "source_name": "Middle East Spectator",
+    "count": 17,
+    "earliest_date": "2026-09-21T23:34:39Z",
+    "latest_date": "2026-09-29T12:13:29Z"
+  },
+  {
+    "source_id": "name:AP News",
+    "source_name": "AP News",
+    "count": 7,
+    "earliest_date": "2026-09-22T07:07:01Z",
+    "latest_date": "2026-09-30T23:02:31Z"
+  },
+  {
+    "source_id": "name:General Staff of the Armed Forces of Ukraine",
+    "source_name": "General Staff of the Armed Forces of Ukraine",
+    "count": 2,
+    "earliest_date": "2026-09-22T05:59:04Z",
+    "latest_date": "2026-10-01T10:55:01Z"
+  },
+  {
+    "source_id": "twitter-ian-bremmer",
+    "source_name": "ianbremmer (@ianbremmer)",
+    "count": 4,
+    "earliest_date": "2026-09-22T13:03:07Z",
+    "latest_date": "2026-09-30T18:46:03Z"
+  },
+  {
+    "source_id": "twitter-minhdr18",
+    "source_name": "Minhdr18 OSINT (@Minhdr18)",
+    "count": 9,
+    "earliest_date": "2026-09-22T12:36:38Z",
+    "latest_date": "2026-09-30T11:14:47Z"
+  },
+  {
     "source_id": "twitter-seawatch-intl",
     "source_name": "seawatch_intl (@seawatch_intl)",
     "count": 4,
     "earliest_date": "2026-09-22T12:45:07.000Z",
     "latest_date": "2026-09-30T10:43:26.000Z"
+  },
+  {
+    "source_id": "twitter-us-navy",
+    "source_name": "US Navy (@USNavy)",
+    "count": 13,
+    "earliest_date": "2026-09-22T12:00:29Z",
+    "latest_date": "2026-09-30T21:34:51Z"
   },
   {
     "source_id": "name:Bellum Acta",
@@ -826,11 +462,88 @@
     "latest_date": "2026-09-26T18:40:39Z"
   },
   {
+    "source_id": "telegram-rnintel",
+    "source_name": "Rerum Novarum Intel (@rnintel)",
+    "count": 39,
+    "earliest_date": "2026-09-22T11:31:40Z",
+    "latest_date": "2026-11-17T21:51:00Z"
+  },
+  {
+    "source_id": "twitter-clash-report",
+    "source_name": "Clash Report (@ClashReport)",
+    "count": 13,
+    "earliest_date": "2026-09-22T12:40:15.000Z",
+    "latest_date": "2026-10-01T12:35:01Z"
+  },
+  {
     "source_id": "twitter-uani",
     "source_name": "UANI (@UANI)",
     "count": 11,
     "earliest_date": "2026-09-22T13:07:40.000Z",
     "latest_date": "2026-09-29T19:06:16.000Z"
+  },
+  {
+    "source_id": "telegram-diukraine",
+    "source_name": "Defence Intelligence of Ukraine – GUR MO (@DIUkraine)",
+    "count": 3,
+    "earliest_date": "2026-09-22T11:51:38Z",
+    "latest_date": "2026-09-27T14:34:47Z"
+  },
+  {
+    "source_id": "name:Fox News",
+    "source_name": "Fox News",
+    "count": 1,
+    "earliest_date": "2026-09-22T17:53:37Z",
+    "latest_date": "2026-09-22T17:53:37Z"
+  },
+  {
+    "source_id": "twitter-bbgoriginals",
+    "source_name": "BBG Originals (@BBGOriginals)",
+    "count": 16,
+    "earliest_date": "2026-09-22T16:26:03Z",
+    "latest_date": "2026-09-30T21:32:00Z"
+  },
+  {
+    "source_id": "name:Rerum Novarum Intel",
+    "source_name": "Rerum Novarum Intel",
+    "count": 11,
+    "earliest_date": "2026-09-22T16:13:32Z",
+    "latest_date": "2026-09-29T11:02:36Z"
+  },
+  {
+    "source_id": "twitter-us-fleet-forces",
+    "source_name": "US Fleet Forces (@USFleetForces)",
+    "count": 5,
+    "earliest_date": "2026-09-22T20:00:50Z",
+    "latest_date": "2026-09-29T17:13:32.000Z"
+  },
+  {
+    "source_id": "twitter-tradewindsnews",
+    "source_name": "Tradewindsnews (@Tradewindsnews)",
+    "count": 3,
+    "earliest_date": "2026-09-22T20:21:26Z",
+    "latest_date": "2026-09-30T17:40:18Z"
+  },
+  {
+    "source_id": "webpage-isw-ukraine-interactive-map",
+    "source_name": "ISW Ukraine Interactive Territorial Control Map",
+    "count": 4,
+    "earliest_date": "2026-09-22T21:04:45Z",
+    "latest_date": "2026-09-28T21:19:28Z"
+  },
+  {
+    "source_id": "name:Xinhua News",
+    "source_name": "Xinhua News",
+    "count": 1,
+    "earliest_date": "2026-09-22T22:08:55Z",
+    "latest_date": "2026-09-22T22:08:55Z"
+  },
+  {
+    "source_id": "name:Warshipcam",
+    "source_name": "Warshipcam",
+    "count": 1,
+    "earliest_date": "2026-09-22T23:12:03Z",
+    "latest_date": "2026-09-22T23:12:03Z"
   },
   {
     "source_id": "name:US Pacific Fleet",
@@ -840,6 +553,27 @@
     "latest_date": "2026-09-28T22:22:46Z"
   },
   {
+    "source_id": "twitter-ianellisjones",
+    "source_name": "Ianellisjones (@Ianellisjones)",
+    "count": 6,
+    "earliest_date": "2026-09-22T23:34:49.000Z",
+    "latest_date": "2026-09-30T22:22:16Z"
+  },
+  {
+    "source_id": "twitter-cnni",
+    "source_name": "cnni (@cnni)",
+    "count": 13,
+    "earliest_date": "2026-09-23T06:00:15Z",
+    "latest_date": "2026-11-16T22:59:28.075Z"
+  },
+  {
+    "source_id": "twitter-mondefense",
+    "source_name": "Taiwan Ministry of National Defense (@Mondefense)",
+    "count": 3,
+    "earliest_date": "2026-09-23T06:04:50Z",
+    "latest_date": "2026-11-24T01:02:35Z"
+  },
+  {
     "source_id": "twitter-the-lookout-north",
     "source_name": "The Lookout North (@The_Lookout_N)",
     "count": 2,
@@ -847,11 +581,39 @@
     "latest_date": "2026-09-25T14:00:49Z"
   },
   {
+    "source_id": "telegram-clashreport",
+    "source_name": "Clash Report (@ClashReport)",
+    "count": 6,
+    "earliest_date": "2026-09-23T06:18:22+00:00",
+    "latest_date": "2026-09-29T17:13:48+00:00"
+  },
+  {
+    "source_id": "twitter-tanker-trackers",
+    "source_name": "TankerTrackers (@TankerTrackers)",
+    "count": 11,
+    "earliest_date": "2026-09-23T13:02:23Z",
+    "latest_date": "2026-09-29T17:55:25Z"
+  },
+  {
+    "source_id": "telegram-afustratcom",
+    "source_name": "AFU Strategic Communications (@AFUStratCom)",
+    "count": 1,
+    "earliest_date": "2026-09-23T12:05:00+00:00",
+    "latest_date": "2026-09-23T12:05:00+00:00"
+  },
+  {
     "source_id": "name:WarLife 18+",
     "source_name": "WarLife 18+",
     "count": 2,
     "earliest_date": "2026-09-23T13:24:32Z",
     "latest_date": "2026-09-23T13:24:32Z"
+  },
+  {
+    "source_id": "name:Critical Threats Project",
+    "source_name": "Critical Threats Project",
+    "count": 1,
+    "earliest_date": "2026-09-23T17:18:54.000Z",
+    "latest_date": "2026-09-23T17:18:54.000Z"
   },
   {
     "source_id": "name:cnnbrk",
@@ -882,6 +644,20 @@
     "latest_date": "2026-09-23T22:26:27.000Z"
   },
   {
+    "source_id": "twitter-scs-pi",
+    "source_name": "SCS Probing Initiative (@SCS_PI)",
+    "count": 6,
+    "earliest_date": "2026-09-24T03:14:39Z",
+    "latest_date": "2026-10-01T11:40:20.000Z"
+  },
+  {
+    "source_id": "twitter-japan-joint-staff",
+    "source_name": "Japan Joint Staff (@JapanJointStaff)",
+    "count": 5,
+    "earliest_date": "2026-09-24T08:18:23.000Z",
+    "latest_date": "2026-09-29T12:14:29Z"
+  },
+  {
     "source_id": "name:Generalstaffzsu",
     "source_name": "Generalstaffzsu",
     "count": 1,
@@ -896,6 +672,41 @@
     "latest_date": "2026-09-24T08:25:24+00:00"
   },
   {
+    "source_id": "twitter-esri",
+    "source_name": "Esri (@Esri)",
+    "count": 1,
+    "earliest_date": "2026-09-24T12:52:26.000Z",
+    "latest_date": "2026-09-24T12:52:26.000Z"
+  },
+  {
+    "source_id": "twitter-c4ads",
+    "source_name": "C4ADS (@C4ADS)",
+    "count": 2,
+    "earliest_date": "2026-09-24T13:06:48Z",
+    "latest_date": "2026-09-30T18:16:20Z"
+  },
+  {
+    "source_id": "name:Scmpnews",
+    "source_name": "Scmpnews",
+    "count": 7,
+    "earliest_date": "2026-09-24T13:24:42Z",
+    "latest_date": "2026-09-27T20:57:30Z"
+  },
+  {
+    "source_id": "name:Middle East Eye",
+    "source_name": "Middle East Eye",
+    "count": 17,
+    "earliest_date": "2026-09-24T14:14:51Z",
+    "latest_date": "2026-09-29T03:05:14Z"
+  },
+  {
+    "source_id": "name:inside_nk",
+    "source_name": "inside_nk",
+    "count": 2,
+    "earliest_date": "2026-09-24T12:59:22Z",
+    "latest_date": "2026-09-24T13:36:03Z"
+  },
+  {
     "source_id": "name:Africafactszone",
     "source_name": "Africafactszone",
     "count": 1,
@@ -903,11 +714,25 @@
     "latest_date": "2026-09-24T12:41:49Z"
   },
   {
+    "source_id": "name:OSINT Technical",
+    "source_name": "OSINT Technical",
+    "count": 5,
+    "earliest_date": "2026-09-24T19:23:15.000Z",
+    "latest_date": "2026-09-30T18:48:21.000Z"
+  },
+  {
     "source_id": "name:C4ADS",
     "source_name": "C4ADS",
     "count": 1,
     "earliest_date": "2026-09-24T18:00:22Z",
     "latest_date": "2026-09-24T18:00:22Z"
+  },
+  {
+    "source_id": "twitter-imo-hq",
+    "source_name": "IMO HQ (@IMOHQ)",
+    "count": 2,
+    "earliest_date": "2026-09-24T13:45:46.000Z",
+    "latest_date": "2026-09-29T17:18:19Z"
   },
   {
     "source_id": "twitter-militarylandnet",
@@ -931,6 +756,20 @@
     "latest_date": "2026-09-25T09:24:41Z"
   },
   {
+    "source_id": "name:Serhii FLASH — Technologies",
+    "source_name": "Serhii FLASH — Technologies",
+    "count": 1,
+    "earliest_date": "2026-09-25T19:31:22Z",
+    "latest_date": "2026-09-25T19:31:22Z"
+  },
+  {
+    "source_id": "telegram-serhii-flash",
+    "source_name": "Serhii FLASH — Technologies (@serhii_flash)",
+    "count": 4,
+    "earliest_date": "2026-09-26T08:52:32Z",
+    "latest_date": "2026-10-01T10:54:11Z"
+  },
+  {
     "source_id": "name:Thewarzonewire",
     "source_name": "Thewarzonewire",
     "count": 3,
@@ -943,6 +782,13 @@
     "count": 1,
     "earliest_date": "2026-09-26T19:00:01Z",
     "latest_date": "2026-09-26T19:00:01Z"
+  },
+  {
+    "source_id": "name:War Translated",
+    "source_name": "War Translated",
+    "count": 1,
+    "earliest_date": "2026-09-26T17:20:45Z",
+    "latest_date": "2026-09-26T17:20:45Z"
   },
   {
     "source_id": "name:UNITED24Media",
@@ -973,11 +819,25 @@
     "latest_date": "2026-10-01T11:00:33Z"
   },
   {
+    "source_id": "name:South China Morning Post (@Scmpnews)",
+    "source_name": "South China Morning Post (@Scmpnews)",
+    "count": 1,
+    "earliest_date": "2026-09-27T23:05:02.000Z",
+    "latest_date": "2026-09-27T23:05:02.000Z"
+  },
+  {
     "source_id": "twitter-shipnews",
     "source_name": "Ship News (@ShipNews)",
     "count": 10,
     "earliest_date": "2026-09-28T17:37:23Z",
     "latest_date": "2026-10-30T18:37:14.000Z"
+  },
+  {
+    "source_id": "twitter-vantortech",
+    "source_name": "vantortech (@vantortech)",
+    "count": 1,
+    "earliest_date": "2026-09-28T17:40:59Z",
+    "latest_date": "2026-09-28T17:40:59Z"
   },
   {
     "source_id": "name:Tradewindsnews",
@@ -994,6 +854,13 @@
     "latest_date": "2026-09-30T17:25:32Z"
   },
   {
+    "source_id": "twitter-coastguard-ph",
+    "source_name": "Philippine Coast Guard (@CoastGuardPH)",
+    "count": 1,
+    "earliest_date": "2026-09-30T04:21:20Z",
+    "latest_date": "2026-09-30T04:21:20Z"
+  },
+  {
     "source_id": "name:twitter-foxnews",
     "source_name": "twitter-foxnews",
     "count": 1,
@@ -1006,6 +873,13 @@
     "count": 1,
     "earliest_date": "2026-10-01T11:31:06Z",
     "latest_date": "2026-10-01T11:31:06Z"
+  },
+  {
+    "source_id": "name:Defence Intelligence of Ukraine – GUR MO",
+    "source_name": "Defence Intelligence of Ukraine – GUR MO",
+    "count": 1,
+    "earliest_date": "2026-10-01T10:42:31Z",
+    "latest_date": "2026-10-01T10:42:31Z"
   },
   {
     "source_id": "name:The Lookout North",
