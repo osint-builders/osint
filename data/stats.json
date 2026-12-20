@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-20T03:21:04.907Z",
+  "last_updated": "2026-12-20T18:31:53.068Z",
   "data_range": {
     "oldest_date": "2026-09-21",
-    "newest_date": "2026-12-19"
+    "newest_date": "2026-12-20"
   },
   "statistics": {
-    "total_events": 1698,
+    "total_events": 1699,
     "events_by_month": {
       "2026-09": 1548,
       "2026-10": 121,
       "2026-11": 23,
-      "2026-12": 6
+      "2026-12": 7
     },
     "events_by_source": {
       "CSIS Korea Chair (@CSISKoreaChair)": 5,
@@ -144,12 +144,12 @@
       "Defence Intelligence of Ukraine – GUR MO": 1,
       "The Lookout North": 1,
       "Ministry of National Defense Taiwan": 1,
-      "Ukrinform War (ukrinform.net)": 7,
+      "Ukrinform War (ukrinform.net)": 8,
       "Mondefense (@Mondefense)": 1,
       "Armed Forces of the Philippines (@TeamAFP)": 1
     },
     "media_files": {
-      "images": 310,
+      "images": 311,
       "videos": 0
     }
   },
@@ -185,7 +185,8 @@
     "2026-12-06": 1,
     "2026-12-15": 2,
     "2026-12-16": 2,
-    "2026-12-19": 1
+    "2026-12-19": 1,
+    "2026-12-20": 1
   },
-  "average_confidence": 0.7800094517958429
+  "average_confidence": 0.7798394711992463
 }
