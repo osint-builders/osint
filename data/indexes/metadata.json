@@ -50147,5 +50147,46 @@
     ],
     "link_preview_image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1797787354-168.jpg",
     "image_origin": "article"
+  },
+  {
+    "id": "evt_129312315601354752",
+    "title": "Ukrainian General Staff Pledges Compliance With U.S.-Brokered Holiday Ceasefire",
+    "summary": "General Staff of the Armed Forces of Ukraine reports that Ukrainian Defense Forces will observe a holiday ceasefire starting 23:01 Kyiv time on 23 December 2026. The General Staff states that the ceasefire covers all Ukrainian territory, the Black Sea, and all weapon types across three 48-hour periods. The notice credits the United States with participating in the agreement.",
+    "date_event": null,
+    "date_published": "2026-12-23T19:16:58Z",
+    "geo": {
+      "lat": 49.4871968,
+      "lon": 31.2718321,
+      "location_name": "Ukraine",
+      "precision": "country",
+      "country": "Ukraine"
+    },
+    "topics": [
+      "ceasefire",
+      "ukraine",
+      "diplomacy"
+    ],
+    "confidence": 0.7,
+    "source_name": "General Staff of the Armed Forces of Ukraine (@GeneralStaffZSU)",
+    "links": [
+      {
+        "url": "https://t.me/GeneralStaffZSU/43265",
+        "label": "General Staff Telegram notice (original report)"
+      },
+      {
+        "url": "https://kyivindependent.com/christmas-ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/",
+        "label": "Kyiv Independent"
+      },
+      {
+        "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-war-christmas-ceasefires-skepticism-missile-strikes-rcna615934",
+        "label": "NBC News"
+      },
+      {
+        "url": "https://www.ukrinform.ua/rubric-ato/4198389-sili-oboroni-zabezpecat-dotrimanna-tisi-na-rizdvanonovoricni-svata-genstab.html",
+        "label": "Ukrinform"
+      }
+    ],
+    "link_preview_image": "https://assets.kyivindependent.com/content/images/2026/12/AP26357324536687_20261223-130540_20261223-170315-16x9.jpg",
+    "image_origin": "article"
   }
 ]

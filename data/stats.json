@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-22T20:33:39.794Z",
+  "last_updated": "2026-12-23T20:05:57.034Z",
   "data_range": {
     "oldest_date": "2026-09-21",
-    "newest_date": "2026-12-20"
+    "newest_date": "2026-12-23"
   },
   "statistics": {
-    "total_events": 1699,
+    "total_events": 1700,
     "events_by_month": {
       "2026-09": 1548,
       "2026-10": 121,
       "2026-11": 23,
-      "2026-12": 7
+      "2026-12": 8
     },
     "events_by_source": {
       "CSIS Korea Chair (@CSISKoreaChair)": 5,
@@ -24,7 +24,7 @@
       "Wagner Z Group (@wagner_group_pmcr)": 12,
       "Our Wars, Today (@ourwarstoday)": 4,
       "Middle East Spectator (@Middle_East_Spectator)": 28,
-      "General Staff of the Armed Forces of Ukraine (@GeneralStaffZSU)": 16,
+      "General Staff of the Armed Forces of Ukraine (@GeneralStaffZSU)": 17,
       "Geopolitics Prime (@geopolitics_prime)": 67,
       "Clash Report (@ClashReport)": 98,
       "Australian Defence (@DefenceAust)": 12,
@@ -149,7 +149,7 @@
       "Armed Forces of the Philippines (@TeamAFP)": 1
     },
     "media_files": {
-      "images": 311,
+      "images": 312,
       "videos": 0
     }
   },
@@ -186,7 +186,8 @@
     "2026-12-15": 2,
     "2026-12-16": 2,
     "2026-12-19": 1,
-    "2026-12-20": 1
+    "2026-12-20": 1,
+    "2026-12-23": 1
   },
-  "average_confidence": 0.7798394711992463
+  "average_confidence": 0.779764150943398
 }
