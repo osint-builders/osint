@@ -50188,5 +50188,51 @@
     ],
     "link_preview_image": "https://assets.kyivindependent.com/content/images/2026/12/AP26357324536687_20261223-130540_20261223-170315-16x9.jpg",
     "image_origin": "article"
+  },
+  {
+    "id": "evt_130035375568592896",
+    "title": "Kata'ib Hezbollah Claims Attack on US Base in Kuwait",
+    "summary": "Kata'ib Hezbollah claims an operation against a US base in Kuwait on December 24, citing a recent US attack on Iraq as its motive. The Kuwaiti army and Foreign Ministry separately report drone attacks launched from Iraq, but neither names the group. The specific claim lacks independent support.",
+    "date_event": null,
+    "date_published": "2026-12-25T19:35:39Z",
+    "geo": {
+      "lat": 29.2733964,
+      "lon": 47.4979476,
+      "location_name": "Kuwait",
+      "precision": "country",
+      "country": "Kuwait"
+    },
+    "topics": [
+      "kataib-hezbollah",
+      "kuwait",
+      "militia-claim",
+      "force-protection"
+    ],
+    "confidence": 0.4,
+    "source_name": "Rerum Novarum Intel (@rnintel)",
+    "links": [
+      {
+        "url": "https://t.me/rnintel/70056",
+        "label": "Rerum Novarum Intel Telegram post (queued candidate and original report)"
+      },
+      {
+        "url": "https://www.shafaq.com/ar/%D8%A3%D9%85%D9%80%D9%86/%D9%83%D8%AA%D8%A7-%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AA%D8%AA%D8%A8%D9%86%D9%89-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D9%85%D9%8A%D8%B1%D9%83%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D9%83%D9%88%D9%8A%D8%AA",
+        "label": "Shafaq News report quoting the statement (Arabic)"
+      },
+      {
+        "url": "https://www.arabnews.com/middle-east/drone-attacks-on-kuwait-were-launched-from-iraq-says-foreign-ministry-3017771",
+        "label": "Arab News: Kuwaiti Foreign Ministry attribution"
+      },
+      {
+        "url": "https://www.news18.com/world/kuwait-air-defences-intercept-fresh-drone-threat-in-second-attack-this-week-ws-l-10482520.html",
+        "label": "News18: Kuwaiti army interception statement"
+      },
+      {
+        "url": "https://www.khaleejtimes.com/world/gulf/kuwait-drone-attack-from-iraq-condemns-escalation",
+        "label": "Khaleej Times: Kuwaiti Foreign Ministry statement"
+      }
+    ],
+    "link_preview_image": "https://media.shafaq.com/media/arcella/1798227681316.webp",
+    "image_origin": "article"
   }
 ]

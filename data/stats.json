@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-24T20:05:07.914Z",
+  "last_updated": "2026-12-25T19:58:41.863Z",
   "data_range": {
     "oldest_date": "2026-09-21",
-    "newest_date": "2026-12-23"
+    "newest_date": "2026-12-25"
   },
   "statistics": {
-    "total_events": 1700,
+    "total_events": 1701,
     "events_by_month": {
       "2026-09": 1548,
       "2026-10": 121,
       "2026-11": 23,
-      "2026-12": 8
+      "2026-12": 9
     },
     "events_by_source": {
       "CSIS Korea Chair (@CSISKoreaChair)": 5,
@@ -79,7 +79,7 @@
       "seawatch_intl (@seawatch_intl)": 4,
       "US Navy (@USNavy)": 13,
       "Bellum Acta": 5,
-      "Rerum Novarum Intel (@rnintel)": 34,
+      "Rerum Novarum Intel (@rnintel)": 35,
       "UANI (@UANI)": 11,
       "Defence Intelligence of Ukraine – GUR MO (@DIUkraine)": 3,
       "Institute for the Study of War": 3,
@@ -149,7 +149,7 @@
       "Armed Forces of the Philippines (@TeamAFP)": 1
     },
     "media_files": {
-      "images": 312,
+      "images": 313,
       "videos": 0
     }
   },
@@ -187,7 +187,8 @@
     "2026-12-16": 2,
     "2026-12-19": 1,
     "2026-12-20": 1,
-    "2026-12-23": 1
+    "2026-12-23": 1,
+    "2026-12-25": 1
   },
-  "average_confidence": 0.779764150943398
+  "average_confidence": 0.7794062205466559
 }
