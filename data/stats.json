@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-27T03:57:30.050Z",
+  "last_updated": "2026-12-27T18:59:55.050Z",
   "data_range": {
     "oldest_date": "2026-09-27",
-    "newest_date": "2026-12-25"
+    "newest_date": "2026-12-27"
   },
   "statistics": {
-    "total_events": 574,
+    "total_events": 575,
     "events_by_month": {
       "2026-09": 421,
       "2026-10": 121,
       "2026-11": 23,
-      "2026-12": 9
+      "2026-12": 10
     },
     "events_by_source": {
       "inside_nk (@inside_nk)": 3,
@@ -110,12 +110,12 @@
       "Ministry of National Defense Taiwan": 1,
       "Clash Report": 1,
       "My Lord Bebo (@MyLordBebo)": 1,
-      "Ukrinform War (ukrinform.net)": 8,
+      "Ukrinform War (ukrinform.net)": 9,
       "Mondefense (@Mondefense)": 1,
       "Armed Forces of the Philippines (@TeamAFP)": 1
     },
     "media_files": {
-      "images": 134,
+      "images": 135,
       "videos": 0
     }
   },
@@ -148,7 +148,8 @@
     "2026-12-19": 1,
     "2026-12-20": 1,
     "2026-12-23": 1,
-    "2026-12-25": 1
+    "2026-12-25": 1,
+    "2026-12-27": 1
   },
-  "average_confidence": 0.7645144356955389
+  "average_confidence": 0.7639528795811527
 }

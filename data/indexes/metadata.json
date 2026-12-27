@@ -17446,5 +17446,41 @@
     ],
     "link_preview_image": "https://media.shafaq.com/media/arcella/1798227681316.webp",
     "image_origin": "article"
+  },
+  {
+    "id": "evt_130745449270235136",
+    "title": "Ukrinform War (ukrinform.net) Reports Kremenchuk Injury Toll Rises to 29 in Russian Drone Attack",
+    "summary": "Ukrinform War (ukrinform.net) reports that the injury toll from a Russian drone attack on Kremenchuk, Poltava region, rose to 29, including a child. The Poltava Regional Military Administration head posted the update on Telegram, and eight of the injured received hospital treatment.",
+    "date_event": null,
+    "date_published": "2026-12-27T18:19:00Z",
+    "geo": {
+      "lat": 49.0629553,
+      "lon": 33.403516,
+      "location_name": "Kremenchuk, Poltava Oblast, Ukraine",
+      "precision": "city",
+      "country": "Ukraine",
+      "region": "Poltava Oblast",
+      "city": "Kremenchuk"
+    },
+    "topics": [
+      "drone-attack",
+      "civilian-casualty",
+      "kremenchuk",
+      "poltava-oblast"
+    ],
+    "confidence": 0.55,
+    "source_name": "Ukrinform War (ukrinform.net)",
+    "links": [
+      {
+        "url": "https://www.ukrinform.net/rubric-ato/4199416-russian-drone-attack-on-kremenchuk-kills-one-injures-29.html",
+        "label": "Ukrinform original report"
+      },
+      {
+        "url": "https://www.rte.ie/news/world/2026/1227/1604118-ukraine-russia/",
+        "label": "RTE report citing national police casualty count"
+      }
+    ],
+    "link_preview_image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1798367310-712.jpg",
+    "image_origin": "article"
   }
 ]
