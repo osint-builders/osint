@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-28T23:54:59.518Z",
+  "last_updated": "2026-12-29T21:20:24.399Z",
   "data_range": {
     "oldest_date": "2026-09-27",
-    "newest_date": "2026-12-27"
+    "newest_date": "2026-12-29"
   },
   "statistics": {
-    "total_events": 575,
+    "total_events": 576,
     "events_by_month": {
       "2026-09": 421,
       "2026-10": 121,
       "2026-11": 23,
-      "2026-12": 10
+      "2026-12": 11
     },
     "events_by_source": {
       "inside_nk (@inside_nk)": 3,
@@ -19,7 +19,7 @@
       "Sim Nasr (@SimNasr)": 8,
       "Taiwan News (@TaiwanNewsEN)": 11,
       "Middle East Spectator (@Middle_East_Spectator)": 12,
-      "Intel Slava Z (@intelslava)": 15,
+      "Intel Slava Z (@intelslava)": 16,
       "Middle East Eye (@MiddleEastEye)": 21,
       "Japan Joint Staff (@JapanJointStaff)": 2,
       "Clash Report (@ClashReport)": 35,
@@ -115,7 +115,7 @@
       "Armed Forces of the Philippines (@TeamAFP)": 1
     },
     "media_files": {
-      "images": 135,
+      "images": 136,
       "videos": 0
     }
   },
@@ -149,7 +149,8 @@
     "2026-12-20": 1,
     "2026-12-23": 1,
     "2026-12-25": 1,
-    "2026-12-27": 1
+    "2026-12-27": 1,
+    "2026-12-29": 1
   },
-  "average_confidence": 0.7639528795811527
+  "average_confidence": 0.7635248041775466
 }

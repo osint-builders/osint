@@ -17482,5 +17482,45 @@
     ],
     "link_preview_image": "https://static.ukrinform.com/photos/2026_12/thumb_files/630_360_1798367310-712.jpg",
     "image_origin": "article"
+  },
+  {
+    "id": "evt_131505653905625088",
+    "title": "Two Arizona Air National Guard F-16s Collide and Catch Fire at Tucson International Airport",
+    "summary": "Local television outlets report that two F-16C fighters from the 162nd Wing of the Arizona Air National Guard collided on a taxiway at Tucson International Airport and caught fire. KVOA reports that both pilots got out safely, citing a U.S. military official.",
+    "date_event": null,
+    "date_published": "2026-12-29T20:45:00Z",
+    "geo": {
+      "lat": 32.1126477,
+      "lon": -110.9346376,
+      "location_name": "Tucson International Airport, Tucson, Arizona",
+      "precision": "exact",
+      "country": "United States",
+      "region": "Arizona",
+      "city": "Tucson"
+    },
+    "topics": [
+      "military-aviation",
+      "aircraft-accident",
+      "air-national-guard",
+      "tucson"
+    ],
+    "confidence": 0.6,
+    "source_name": "Intel Slava Z (@intelslava)",
+    "links": [
+      {
+        "url": "https://t.me/intelslava/100958",
+        "label": "Queued Telegram candidate"
+      },
+      {
+        "url": "https://www.azfamily.com/2026/12/29/two-f-16-planes-caught-fire-runway-tucson-international/",
+        "label": "azfamily (original report)"
+      },
+      {
+        "url": "https://www.kvoa.com/news/local/both-pilots-safe-after-two-f-16s-collide-catch-fire-at-tucson-international-airport/article_f0280c12-b6b7-447d-8ec7-6fc102e6bfb8.html",
+        "label": "KVOA"
+      }
+    ],
+    "link_preview_image": "https://cdn5.telesco.pe/file/i4cFZ0VLxuugQvLaotp6s4oFPCPXl8twBA_jO2eXnGhp79QCmZQ2ARDkpxUK6tUz2gBvjbt0UI3GJAnC3RsKQw81PgYsICnvFfX5L9WJNwrjwvIm2X2DcUhP_jbcW_-1hDSu00RmJnZFyMVa7fqpfGiGC7tISGswQt6RySkLmbK3wuH2TRB5m3uq1lcbDIeTQ3NuZejVRBcghoR-K2QsBsPYZHVs94ow0U-HN5W--GrzOaE4WZE5J9qZFT8bLRqH9lgy92sub_eVPb0IrQ2L3QLDxE6uMj9HJVsBWfpYrKfehnWWnY2Wzsd06jqNglvxetqgKWUBT-wJZ5cR21lzWA.jpg",
+    "image_origin": "article"
   }
 ]
