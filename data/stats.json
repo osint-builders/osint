@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-30T20:52:32.452Z",
+  "last_updated": "2026-12-31T21:03:05.869Z",
   "data_range": {
     "oldest_date": "2026-09-27",
-    "newest_date": "2026-12-29"
+    "newest_date": "2026-12-31"
   },
   "statistics": {
-    "total_events": 576,
+    "total_events": 577,
     "events_by_month": {
       "2026-09": 421,
       "2026-10": 121,
       "2026-11": 23,
-      "2026-12": 11
+      "2026-12": 12
     },
     "events_by_source": {
       "inside_nk (@inside_nk)": 3,
@@ -29,7 +29,7 @@
       "Rerum Novarum Intel (@rnintel)": 20,
       "ABC News (@ABC)": 10,
       "Geopolitics Prime (@geopolitics_prime)": 21,
-      "General Staff of the Armed Forces of Ukraine (@GeneralStaffZSU)": 7,
+      "General Staff of the Armed Forces of Ukraine (@GeneralStaffZSU)": 8,
       "UNITED24 Media (@United24media)": 16,
       "Wagner Z Group (@wagner_group_pmcr)": 7,
       "DD Geopolitics (@DDGeopolitics)": 23,
@@ -115,7 +115,7 @@
       "Armed Forces of the Philippines (@TeamAFP)": 1
     },
     "media_files": {
-      "images": 136,
+      "images": 137,
       "videos": 0
     }
   },
@@ -150,7 +150,8 @@
     "2026-12-23": 1,
     "2026-12-25": 1,
     "2026-12-27": 1,
-    "2026-12-29": 1
+    "2026-12-29": 1,
+    "2026-12-31": 1
   },
-  "average_confidence": 0.7635248041775466
+  "average_confidence": 0.7628385416666675
 }
