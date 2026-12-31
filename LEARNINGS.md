@@ -30,6 +30,13 @@ Link to manifest or SCHEMA.md when direct evidence lives there.
 Cap: max 10 KB and 100 entries; orchestrator auto-prunes expired entries. Each entry carries an implicit expiry; when superseded by a manifest edit or your own rerun finding a different root cause, remove the old entry to keep the file fresh.
 
 <!-- entries below this line; newest first -->
+
+## 2026-12-31 21:00Z — X status pages return a JavaScript wall to curl
+**Trigger:** Three ABC and three MiddleEastEye x.com status URLs returned an identical ~32 KB "JavaScript is not available" page to curl, hiding tweet text in batch 1/8.
+**Finding:** The public `https://publish.twitter.com/oembed?url=<status-url>` endpoint returned the full tweet text, author, and date with plain curl and no login.
+**Action for next run:** Try oEmbed before agent-browser for x.com candidates; use the `html` field's text and treat its date as the post date only when the status page confirms it.
+**Expires:** 2027-03-31
+
 ## 2026-12-11 07:15Z — Telegram channel preview pages expose post text without JavaScript
 
 Batch 5/7 (2026-12-11) fetched DDGeopolitics and geopolitics_prime posts from the public `https://t.me/s/<channel>` page with curl; each post's text sat in static HTML inside its `data-post` block. The `?embed=1` post URLs and the `t.me/<channel>/<id>` URLs returned no text, which is why earlier Telegram entries judged the source unscrapable. Next run: fetch `t.me/s/<channel>`, parse the `data-post="<channel>/<id>"` block and its `tgme_widget_message_text` div, and read the `datetime` attribute for publication time.
